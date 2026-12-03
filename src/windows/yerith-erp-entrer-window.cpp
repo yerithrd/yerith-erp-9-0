@@ -297,6 +297,12 @@ YerithEntrerWindow::YerithEntrerWindow():YerithWindowsCommons(),
             this,
             SLOT(calculate_and_display_ALL_benefit_buying_price_percentage()));
 
+
+    connect(lineEdit_prix_vente_en_gros,
+            SIGNAL(textChanged(const QString &)),
+            this,
+            SLOT(calculate_and_display_ALL_benefit_buying_price_percentage()));
+
     /*
      * Fonctionne seulement avec 1 seul configuration.
      */
@@ -314,11 +320,11 @@ YerithEntrerWindow::YerithEntrerWindow():YerithWindowsCommons(),
             SIGNAL(textEdited(const QString &)),
             this,
             SLOT(edited_prix_vente_en_gros(const QString &)));
-
-    connect(lineEdit_prix_vente_en_gros,
-            SIGNAL(editingFinished()),
-            this,
-            SLOT(display_prix_vente_en_gros()));
+//
+//    connect(lineEdit_prix_vente_en_gros,
+//            SIGNAL(editingFinished()),
+//            this,
+//            SLOT(display_prix_vente_en_gros()));
 
 
     connect(lineEdit_pourcentage_prix_dachat_prix_de_vente,
@@ -1608,7 +1614,7 @@ void YerithEntrerWindow::calculate_and_display_benefit_buying_price_percentage_E
         return ;
     }
 
-    if (radioButton_service_vente_de_service_au_client->isChecked() &&
+    if (! radioButton_service_vente_de_service_au_client->isChecked() &&
         checkBox_achat->isChecked())
     {
         double prix_dachat = lineEdit_prix_dachat->text().toDouble();
