@@ -1393,11 +1393,9 @@ bool YerithUtils::
 			_allWindows->getSqlTableModel_departements_produits();
 
 	QString productDepartmentFilter =
-                QString("%1 = '%2' AND %3 = '%4'")
+                QString("%1 = '%2'")
                   .arg(YerithDatabaseTableColumn::NOM_DEPARTEMENT_PRODUIT,
-                       proposedProductDepartmentName_IN_OUT,
-                       YerithDatabaseTableColumn::YRI_Not_PHYSICAL_ASSET_STOCK_DEPARTMENT,
-                       QString::number(BOOL_TO_INT(!PHYSICAL_ASSET_STOCK_department)));
+                       proposedProductDepartmentName_IN_OUT);
 
 
 	departements_produits_SqlTableModel

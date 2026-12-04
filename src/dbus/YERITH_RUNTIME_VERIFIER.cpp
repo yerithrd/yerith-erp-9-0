@@ -40,6 +40,15 @@ YERITH_RUNTIME_VERIFIER::YERITH_RUNTIME_VERIFIER()
     _YRI_DB_RUNTIME_VERIF_instances.append(a_YRI_DB_RUNTIME_VERIF_instance_Cancellation_matter_1);
 
 
+	com::yerith::rd::IYRIruntimeverification	*a_YRI_DB_RUNTIME_VERIF_instance_yr_no_duplicate_sql_TABLE =
+			new com::yerith::rd::IYRIruntimeverification(systemYerithService,
+														"/yr_no_duplicate_sql_TABLE",
+														QDBusConnection::systemBus(),
+														this);
+
+    _YRI_DB_RUNTIME_VERIF_instances.append(a_YRI_DB_RUNTIME_VERIF_instance_yr_no_duplicate_sql_TABLE);
+
+
 	com::yerith::rd::IYRIruntimeverification	*a_YRI_DB_RUNTIME_VERIF_instance_yr_missing_department_NO_DELETE =
 			new com::yerith::rd::IYRIruntimeverification(systemYerithService,
 														"/yr_missing_department_NO_DELETE",
