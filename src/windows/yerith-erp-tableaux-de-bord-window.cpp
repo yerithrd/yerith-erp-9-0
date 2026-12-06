@@ -1321,6 +1321,8 @@ void *YerithTableauxDeBordWindow::generer()
     }
 
     emit SIGNAL_INCREMENT_PROGRESS_BAR(92);
+
+    return 0;
 }
 
 
@@ -3347,6 +3349,8 @@ void *YerithTableauxDeBordWindow::bilanComptable()
     }
 
     YerithERPProcess::startPdfViewerProcess(pdfCustomerDataFileName);
+
+    return 0;
 }
 
 
@@ -6101,6 +6105,8 @@ void *YerithTableauxDeBordWindow::choisirEvolutionDuChiffreDaffaire()
     }
 
     emit SIGNAL_INCREMENT_PROGRESS_BAR(90);
+
+    return 0;
 }
 
 
