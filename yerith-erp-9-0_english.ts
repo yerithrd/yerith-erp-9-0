@@ -20562,7 +20562,7 @@ stock (service)
     <message>
         <location filename="ui/pos/yerith-erp-pointdevente-methode-paiement-comptant-entree-dialog.ui" line="459"/>
         <source>Dialog</source>
-        <translation></translation>
+        <translation>Dialog</translation>
     </message>
     <message>
         <location filename="ui/pos/yerith-erp-pointdevente-methode-paiement-comptant-entree-dialog.ui" line="974"/>
