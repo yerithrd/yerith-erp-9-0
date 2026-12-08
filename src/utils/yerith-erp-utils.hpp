@@ -691,7 +691,8 @@ public:
                                          QTableWidget 	&tableStandardItemModel,
                                          int 			quantiteVendue,
                                          double 		totalTVA,
-										 double 		sommeTotal);
+										 double 		sommeTotal,
+										 YerithWindowsCommons   *aCallingWindow = 0);
 
     static void getFactureSmallTexTableString(QString 		&texTable_IN_OUT,
                                               QTableWidget 	&tableStandardItemModel,

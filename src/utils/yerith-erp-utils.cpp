@@ -4884,7 +4884,8 @@ void YerithUtils::getFactureTexTableString(QString 			&texTable_IN_OUT,
 										   QTableWidget 	&tableStandardItemModel,
 										   int 				quantiteVendue,
 										   double 			totalTVA,
-										   double 			sommeTotal)
+										   double 			sommeTotal,
+										   YerithWindowsCommons   *aCallingWindow /* = 0 */)
 {
 	texTable_IN_OUT.append("\\begin{table*}[!htbp]\n"
 			"\\resizebox{\\textwidth}{!}{\n"
@@ -5037,11 +5038,25 @@ void YerithUtils::getFactureTexTableString(QString 			&texTable_IN_OUT,
     append
     ("TOTAL");
 #endif
-	texTable_IN_OUT.append(
+
+    if (aCallingWindow == _allWindows->_ventesWindow)
+    {
+    	texTable_IN_OUT.append(
 			QString(
-					"\\multicolumn{%1}{|c|}{\\textbf{%2}} & %3 & & & %4 & %5 \\\\ \\hline \n").arg(
+					"\\multicolumn{%1}{|c}{\\textbf{%2}} & & %3 & & %4 & %5 \\\\ \\hline \n").arg(
 					GET_NUM_STRING(tableStandardItemModel.columnCount() - 6),
 					totalStr, quantiteVendueStr, totalTVAStr, sommeTotalStr));
+    }
+    else
+    {
+    	texTable_IN_OUT.append(
+			QString(
+					"\\multicolumn{%1}{|c|}{\\textbf{%2}} & %3 & & %4 & & %5 \\\\ \\hline \n").arg(
+					GET_NUM_STRING(tableStandardItemModel.columnCount() - 6),
+					totalStr, quantiteVendueStr, totalTVAStr, sommeTotalStr));
+    }
+
+
 	//Removes the empty character "" from Latex output
 	texTable_IN_OUT.replace("\"\"", "");
 	texTable_IN_OUT.append("\\end{tabular}}\n"

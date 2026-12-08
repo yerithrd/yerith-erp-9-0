@@ -556,7 +556,9 @@ void YerithVentesWindow::slot_regenerer_recu_client_vente()
     YerithUtils::getFactureTexTableString(factureTexTable,
                                           tableau_nouveau_recu,
                                           quantite_totale_vendue,
-                                          montant_tva, montant_total_vente);
+                                          montant_tva,
+                                          montant_total_vente,
+                                          this);
 
 
     YerithInfoEntreprise &infoEntreprise = _allWindows->getInfoEntreprise();
