@@ -1152,7 +1152,8 @@ QString YerithPointDeVenteWindow::imprimer_recu_vendu_grand(QString
                                           *tableWidget_articles,
                                           _quantiteAVendre,
 										  _tva,
-										  _sommeTotal);
+										  _sommeTotal,
+										  _SERVICE);
 
     YerithPOSUser *yerithUser = _allWindows->getUser();
 
