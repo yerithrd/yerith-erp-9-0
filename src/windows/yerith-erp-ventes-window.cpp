@@ -383,7 +383,7 @@ void YerithVentesWindow::slot_regenerer_recu_client_vente()
         return;
     }
 
-    uint columns_size = 8;
+    uint columns_size = 9;
 
     QTableWidget tableau_nouveau_recu;
 
@@ -427,11 +427,17 @@ void YerithVentesWindow::slot_regenerer_recu_client_vente()
     tableau_nouveau_recu.setHorizontalHeaderItem(7,
                                                  new
                                                  QTableWidgetItem
+                                                 (QObject::tr("SERVICE")));
+    tableau_nouveau_recu.setHorizontalHeaderItem(8,
+                                                 new
+                                                 QTableWidgetItem
                                                  (QObject::tr
                                                   ("Total TTC")));
 
 
     double quantite_totale_vendue = 0.0;
+
+    double montant_total_SERVICE_AJOUT_COMMERCIAL = 0.0;
 
     double montant_tva = 0.0;
 
@@ -477,6 +483,10 @@ void YerithVentesWindow::slot_regenerer_recu_client_vente()
                             toInt();
         }
 
+
+        montant_total_SERVICE_AJOUT_COMMERCIAL +=
+                        GET_SQL_RECORD_DATA(a_ref_recu_vendu_qsql_query,
+                                            YerithDatabaseTableColumn::SERVICE_SUPPLEMENT_AJOUT_COMMERCIAL).toDouble();
 
         montant_tva +=
                         GET_SQL_RECORD_DATA(a_ref_recu_vendu_qsql_query,
@@ -545,6 +555,12 @@ void YerithVentesWindow::slot_regenerer_recu_client_vente()
                                      new
                                      QTableWidgetItem(GET_SQL_RECORD_DATA
                                                       (a_ref_recu_vendu_qsql_query,
+                                                       YerithDatabaseTableColumn::SERVICE_SUPPLEMENT_AJOUT_COMMERCIAL)));
+
+        tableau_nouveau_recu.setItem(row, 8,
+                                     new
+                                     QTableWidgetItem(GET_SQL_RECORD_DATA
+                                                      (a_ref_recu_vendu_qsql_query,
                                                        YerithDatabaseTableColumn::
                                                        MONTANT_TOTAL_VENTE)));
 
@@ -558,6 +574,7 @@ void YerithVentesWindow::slot_regenerer_recu_client_vente()
                                           quantite_totale_vendue,
                                           montant_tva,
                                           montant_total_vente,
+                                          montant_total_SERVICE_AJOUT_COMMERCIAL,
                                           this);
 
 

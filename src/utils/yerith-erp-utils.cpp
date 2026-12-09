@@ -4885,6 +4885,7 @@ void YerithUtils::getFactureTexTableString(QString 			&texTable_IN_OUT,
 										   int 				quantiteVendue,
 										   double 			totalTVA,
 										   double 			sommeTotal,
+										   double 		    total_SERVICE_Ajout_Commercial,
 										   YerithWindowsCommons   *aCallingWindow /* = 0 */)
 {
 	texTable_IN_OUT.append("\\begin{table*}[!htbp]\n"
@@ -5020,13 +5021,24 @@ void YerithUtils::getFactureTexTableString(QString 			&texTable_IN_OUT,
 	QString quantiteVendueStr(
 			LATEX_IN_OUT_handleForeignAccents(GET_NUM_STRING(quantiteVendue)));
 	quantiteVendueStr.prepend("\\textbf{").append("}");
+
+
+    QString total_SERVICE_Ajout_CommercialStr(
+        LATEX_IN_OUT_handleForeignAccents(GET_DOUBLE_STRING(total_SERVICE_Ajout_Commercial)));
+    total_SERVICE_Ajout_CommercialStr.prepend("\\textbf{").append("}");
+
+
 	QString totalTVAStr(
 			LATEX_IN_OUT_handleForeignAccents(GET_DOUBLE_STRING(totalTVA)));
 	totalTVAStr.prepend("\\textbf{").append("}");
+
+
 	QString sommeTotalStr(
 			LATEX_IN_OUT_handleForeignAccents(
 					GET_CURRENCY_STRING_NUM(sommeTotal)));
 	sommeTotalStr.prepend("\\textbf{").append("}");
+
+
 	QString totalStr;
 #ifdef YERITH_FRANCAIS_LANGUAGE
     totalStr.
@@ -5043,9 +5055,9 @@ void YerithUtils::getFactureTexTableString(QString 			&texTable_IN_OUT,
     {
     	texTable_IN_OUT.append(
 			QString(
-					"\\multicolumn{%1}{|c}{\\textbf{%2}} & & %3 & & %4 & %5 \\\\ \\hline \n").arg(
-					GET_NUM_STRING(tableStandardItemModel.columnCount() - 6),
-					totalStr, quantiteVendueStr, totalTVAStr, sommeTotalStr));
+					"\\multicolumn{%1}{|c}{\\textbf{%2}} & & %3 & & %4 & %5 & %6 \\\\ \\hline \n").arg(
+					GET_NUM_STRING(tableStandardItemModel.columnCount() - 7),
+					totalStr, quantiteVendueStr, totalTVAStr, total_SERVICE_Ajout_CommercialStr, sommeTotalStr));
     }
     else
     {

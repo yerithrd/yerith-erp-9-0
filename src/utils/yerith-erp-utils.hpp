@@ -692,6 +692,7 @@ public:
                                          int 			quantiteVendue,
                                          double 		totalTVA,
 										 double 		sommeTotal,
+                                         double 		total_SERVICE_Ajout_Commercial = 0.0,
 										 YerithWindowsCommons   *aCallingWindow = 0);
 
     static void getFactureSmallTexTableString(QString 		&texTable_IN_OUT,
