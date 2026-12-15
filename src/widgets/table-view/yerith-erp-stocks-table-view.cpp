@@ -269,8 +269,7 @@ void YerithERPStocksTableView::lister_les_elements_du_tableau(YerithSqlTableMode
             {
             case QVariant::UInt:
 
-                anItem =
-                                new YerithQStandardItem(GET_NUM_STRING(qv.toUInt()));
+                anItem = new YerithQStandardItem(GET_NUM_STRING(qv.toUInt()));
 
                 _stdItemModel->setItem(i, k, anItem);
                 break;
@@ -280,21 +279,17 @@ void YerithERPStocksTableView::lister_les_elements_du_tableau(YerithSqlTableMode
                 if (!YerithUtils::isEqualCaseInsensitive(curTableModelRawHdr,
                                                          YerithDatabaseTableColumn::ID))
                 {
-                    if (YerithUtils::isEqualCaseInsensitive
-                            (curTableModelRawHdr,
-                             YerithDatabaseTableColumn::UNITE_DE_MESURE_DE_VENTE))
+                    if (YerithUtils::isEqualCaseInsensitive(curTableModelRawHdr,
+                                                            YerithDatabaseTableColumn::UNITE_DE_MESURE_DE_VENTE))
                     {
-                        tmpQvString = YerithUtils::_mesureuniteToUserViewString
-                                                    .value(qv.toInt()).toUpper();
+                        tmpQvString = YerithUtils::_mesureuniteToUserViewString.value(qv.toInt()).toUpper();
 
                         anItem = new YerithQStandardItem(tmpQvString);
                     }
-                    else if (YerithUtils::isEqualCaseInsensitive
-                            (curTableModelRawHdr,
-                             YerithDatabaseTableColumn::HISTORIQUE_STOCK_ACTIF))
+                    else if (YerithUtils::isEqualCaseInsensitive(curTableModelRawHdr,
+                                                                 YerithDatabaseTableColumn::HISTORIQUE_STOCK_ACTIF))
                     {
-                        tmpQvString = YerithUtils::_alerte_OUI_NON_ToUserViewString
-                                                    .value(qv.toInt()).toUpper();
+                        tmpQvString = YerithUtils::_alerte_OUI_NON_ToUserViewString.value(qv.toInt()).toUpper();
 
                         anItem = new YerithQStandardItem(tmpQvString);
                     }
@@ -305,9 +300,9 @@ void YerithERPStocksTableView::lister_les_elements_du_tableau(YerithSqlTableMode
                 }
                 else
                 {
-                    YERITH_SAVE_ID_TO_ROW_NUMBER_FOR_YERITH_TABLE_VIEW
-                    (tmpQvString, qv.toInt(), i) anItem =
-                                    new YerithQStandardItem(tmpQvString);
+                    YERITH_SAVE_ID_TO_ROW_NUMBER_FOR_YERITH_TABLE_VIEW(tmpQvString, qv.toInt(), i);
+
+                    anItem = new YerithQStandardItem(tmpQvString);
 
 //                              QDEBUG_STRINGS_OUTPUT_1(QString("row: %1, db_ID: %2")
 //                                                                                      .arg(QString::number(i), tmpQvString));
@@ -320,31 +315,25 @@ void YerithERPStocksTableView::lister_les_elements_du_tableau(YerithSqlTableMode
                 //quantite_totale (c'est la quantite restante en stock)
 
                 if (YerithUtils::isEqualCaseInsensitive(curTableModelRawHdr,
-                                                        YerithDatabaseTableColumn::
-                                                        QUANTITE_TOTALE))
+                                                        YerithDatabaseTableColumn::QUANTITE_TOTALE))
                 {
-                    anItem =
-                                    new YerithQStandardItem(GET_NUM_STRING(qv.toUInt()));
+                    anItem = new YerithQStandardItem(GET_NUM_STRING(qv.toUInt()));
                 }
                 else
                 {
-                    anItem =
-                                    new
-                    YerithQStandardItem(GET_DOUBLE_STRING(qv.toDouble()));
+                    anItem = new YerithQStandardItem(GET_DOUBLE_STRING(qv.toDouble()));
                 }
 
                 _stdItemModel->setItem(i, k, anItem);
                 break;
 
             case QVariant::ULongLong:
-                anItem =
-                                new YerithQStandardItem(GET_NUM_STRING(qv.toULongLong()));
+                anItem = new YerithQStandardItem(GET_NUM_STRING(qv.toULongLong()));
                 _stdItemModel->setItem(i, k, anItem);
                 break;
 
             case QVariant::LongLong:
-                anItem =
-                                new YerithQStandardItem(GET_NUM_STRING(qv.toLongLong()));
+                anItem = new YerithQStandardItem(GET_NUM_STRING(qv.toLongLong()));
                 _stdItemModel->setItem(i, k, anItem);
                 break;
 
@@ -358,12 +347,9 @@ void YerithERPStocksTableView::lister_les_elements_du_tableau(YerithSqlTableMode
                 tmpQvString.append(qv.toString());
 
                 if (!YerithUtils::isEqualCaseInsensitive(curTableModelRawHdr,
-                                                         YerithDatabaseTableColumn::
-                                                         REFERENCE)
-                        && !YerithUtils::
-                        isEqualCaseInsensitive(curTableModelRawHdr,
-                                               YerithDatabaseTableColumn::
-                                               REFERENCE_RECU_DACHAT))
+                                                         YerithDatabaseTableColumn::REFERENCE) &&
+                    !YerithUtils::isEqualCaseInsensitive(curTableModelRawHdr,
+                                                         YerithDatabaseTableColumn::REFERENCE_RECU_DACHAT))
                 {
                     anItem = new YerithQStandardItem(tmpQvString, false);
                 }
@@ -405,16 +391,14 @@ void YerithERPStocksTableView::lister_les_elements_du_tableau(YerithSqlTableMode
                 anItem->setForeground(Qt::white);
 
                 if (YerithUtils::isEqualCaseInsensitive(curTableModelRawHdr,
-                                                        YerithDatabaseTableColumn::
-                                                        QUANTITE_TOTALE)
-                        && quantite_totale.toDouble() <= stock_dalerte.toDouble())
+                                                        YerithDatabaseTableColumn::QUANTITE_TOTALE) &&
+                    quantite_totale.toDouble() <= stock_dalerte.toDouble())
                 {
                     anItem->setForeground(YerithUtils::YERITH_RED_COLOR);
                 }
-                else if (YerithUtils::isEqualCaseInsensitive
-                         (curTableModelRawHdr,
-                          YerithDatabaseTableColumn::DATE_PEREMPTION)
-                         && date_premption.toDate() <= GET_CURRENT_DATE)
+                else if (YerithUtils::isEqualCaseInsensitive(curTableModelRawHdr,
+                                                             YerithDatabaseTableColumn::DATE_PEREMPTION) &&
+                         date_premption.toDate() <= GET_CURRENT_DATE)
                 {
                     anItem->setForeground(YerithUtils::YERITH_RED_COLOR);
                 }

@@ -35,12 +35,20 @@ public:
 
     virtual inline QToolBar *getQMainWindowToolBar()
     {
-        return 0;
+        return toolBar_Sortir_List_Stocks;
     }
 
     void listStocks(YerithSqlTableModel &aSqlTableModel);
 
+
+public slots:
+
+    bool export_csv_file();
+
+
 protected:
+
+    virtual void reinitialiser_colones_db_visibles();
 
     inline void virtual resizeEvent(QResizeEvent *event)
     {

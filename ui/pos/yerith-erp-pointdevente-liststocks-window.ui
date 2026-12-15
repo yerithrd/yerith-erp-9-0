@@ -781,27 +781,8 @@
    </attribute>
    <addaction name="actiondiminuer_la_police_du_tableau"/>
    <addaction name="actionAUGMENTER_LA_POLICE_DU_TABLEAU"/>
-   <addaction name="action_parametrer_les_impressions"/>
    <addaction name="actionExporter_au_format_csv"/>
-   <addaction name="actionAfficherPDF"/>
   </widget>
-  <action name="actionAfficherPDF">
-   <property name="icon">
-    <iconset resource="../../yerith-erp-9-0.qrc">
-     <normaloff>:/yerith-erp-9-0-images/yerith-erp-9-0-pdf-print-icon.svg</normaloff>:/yerith-erp-9-0-images/yerith-erp-9-0-pdf-print-icon.svg</iconset>
-   </property>
-   <property name="text">
-    <string>Imprimer des stocks en vente</string>
-   </property>
-   <property name="toolTip">
-    <string>Imprimer des stocks en vente</string>
-   </property>
-   <property name="font">
-    <font>
-     <pointsize>10</pointsize>
-    </font>
-   </property>
-  </action>
   <action name="actionExporter_au_format_csv">
    <property name="icon">
     <iconset>
@@ -810,24 +791,6 @@
    </property>
    <property name="text">
     <string>Exporter au format csv</string>
-   </property>
-   <property name="font">
-    <font>
-     <pointsize>10</pointsize>
-    </font>
-   </property>
-  </action>
-  <action name="action_parametrer_les_impressions">
-   <property name="icon">
-    <iconset>
-     <normalon>:/yerith-erp-9-0-images/yerith-erp-9-0-printing-settings.png</normalon>
-    </iconset>
-   </property>
-   <property name="text">
-    <string>Paramétrer les impressions PDF</string>
-   </property>
-   <property name="toolTip">
-    <string>Paramétrer les impressions PDF</string>
    </property>
    <property name="font">
     <font>
