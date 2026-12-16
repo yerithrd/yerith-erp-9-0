@@ -2190,7 +2190,7 @@
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -2354,7 +2354,7 @@
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -2518,7 +2518,7 @@
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -2717,7 +2717,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -2881,7 +2881,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -3045,7 +3045,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -7891,9 +7891,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="WindowText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -7945,9 +7945,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="Text">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -7963,9 +7963,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="ButtonText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8042,11 +8042,11 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8055,9 +8055,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="WindowText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8109,9 +8109,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="Text">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8127,9 +8127,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="ButtonText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8206,11 +8206,11 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8370,7 +8370,7 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>255</red>
             <green>255</green>
@@ -8796,9 +8796,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="WindowText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8850,9 +8850,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="Text">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8868,9 +8868,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="ButtonText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8947,11 +8947,11 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -8960,9 +8960,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="WindowText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -9014,9 +9014,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="Text">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -9032,9 +9032,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="ButtonText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -9111,11 +9111,11 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -9275,7 +9275,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>255</red>
             <green>255</green>
@@ -9852,7 +9852,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -10016,7 +10016,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -10180,7 +10180,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -10376,7 +10376,7 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -10540,7 +10540,7 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -10704,7 +10704,7 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -10749,9 +10749,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="WindowText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>0</red>
-            <green>255</green>
-            <blue>0</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -10803,9 +10803,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="Text">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>0</red>
-            <green>255</green>
-            <blue>0</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -10821,9 +10821,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="ButtonText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>0</red>
-            <green>255</green>
-            <blue>0</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -10913,9 +10913,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="WindowText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>0</red>
-            <green>255</green>
-            <blue>0</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -10967,9 +10967,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="Text">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>0</red>
-            <green>255</green>
-            <blue>0</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -10985,9 +10985,9 @@ background-color: rgb(0, 0, 0); </string>
          <colorrole role="ButtonText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>0</red>
-            <green>255</green>
-            <blue>0</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -11408,7 +11408,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -11563,7 +11563,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -11718,7 +11718,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -15734,9 +15734,9 @@ border: 0px rgb(255, 255, 255);</string>
          <colorrole role="WindowText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -15788,9 +15788,9 @@ border: 0px rgb(255, 255, 255);</string>
          <colorrole role="Text">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -15806,9 +15806,9 @@ border: 0px rgb(255, 255, 255);</string>
          <colorrole role="ButtonText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -15885,11 +15885,11 @@ border: 0px rgb(255, 255, 255);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -15898,9 +15898,9 @@ border: 0px rgb(255, 255, 255);</string>
          <colorrole role="WindowText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -15952,9 +15952,9 @@ border: 0px rgb(255, 255, 255);</string>
          <colorrole role="Text">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -15970,9 +15970,9 @@ border: 0px rgb(255, 255, 255);</string>
          <colorrole role="ButtonText">
           <brush brushstyle="SolidPattern">
            <color alpha="255">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -16049,11 +16049,11 @@ border: 0px rgb(255, 255, 255);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>255</red>
-            <green>255</green>
-            <blue>255</blue>
+            <red>170</red>
+            <green>85</green>
+            <blue>127</blue>
            </color>
           </brush>
          </colorrole>
@@ -16213,7 +16213,7 @@ border: 0px rgb(255, 255, 255);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>255</red>
             <green>255</green>
@@ -17172,7 +17172,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -17336,7 +17336,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -17500,7 +17500,7 @@ selection-background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -17696,7 +17696,7 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -17860,7 +17860,7 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -18024,7 +18024,7 @@ background-color: rgb(0, 0, 0); </string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>48</red>
             <green>140</green>
@@ -20039,9 +20039,9 @@ border: none;</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -20203,9 +20203,9 @@ border: none;</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -20367,9 +20367,9 @@ border: none;</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -20546,7 +20546,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -20692,7 +20692,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -20838,7 +20838,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -21011,7 +21011,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -21157,7 +21157,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -21303,7 +21303,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -21498,9 +21498,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -21662,9 +21662,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -21826,9 +21826,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -22025,9 +22025,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -22189,9 +22189,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -22353,9 +22353,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -22552,9 +22552,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -22716,9 +22716,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -22880,9 +22880,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -23079,9 +23079,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -23243,9 +23243,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -23407,9 +23407,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -23586,7 +23586,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -23732,7 +23732,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -23878,7 +23878,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -24076,9 +24076,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -24240,9 +24240,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -24404,9 +24404,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -24583,7 +24583,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -24729,7 +24729,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -24875,7 +24875,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -25073,9 +25073,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -25237,9 +25237,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -25401,9 +25401,9 @@ background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -25600,9 +25600,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -25764,9 +25764,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -25928,9 +25928,9 @@ border: 1px solid rgb(229, 165, 10);
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -26107,7 +26107,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -26253,7 +26253,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -26399,7 +26399,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -26577,7 +26577,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -26723,7 +26723,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -26869,7 +26869,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -27042,7 +27042,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -27188,7 +27188,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -27334,7 +27334,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -27530,7 +27530,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -27694,7 +27694,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -27858,7 +27858,7 @@ background-color: rgb(0, 0, 0);</string>
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -28526,9 +28526,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -28690,9 +28690,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>26</red>
-            <green>95</green>
-            <blue>180</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -28854,9 +28854,9 @@ selection-background-color: rgb(0, 0, 0);</string>
          <colorrole role="PlaceholderText">
           <brush brushstyle="SolidPattern">
            <color alpha="128">
-            <red>0</red>
-            <green>0</green>
-            <blue>0</blue>
+            <red>97</red>
+            <green>53</green>
+            <blue>131</blue>
            </color>
           </brush>
          </colorrole>
@@ -29033,7 +29033,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -29179,7 +29179,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -29325,7 +29325,7 @@ border: 1px solid rgb(229, 165, 10);
           </brush>
          </colorrole>
          <colorrole role="PlaceholderText">
-          <brush brushstyle="NoBrush">
+          <brush brushstyle="SolidPattern">
            <color alpha="128">
             <red>0</red>
             <green>255</green>
@@ -29864,7 +29864,7 @@ background-color: rgb(0, 0, 0);</string>
      <x>0</x>
      <y>0</y>
      <width>800</width>
-     <height>16</height>
+     <height>17</height>
     </rect>
    </property>
    <property name="font">
@@ -32290,11 +32290,6 @@ background-color: rgb(0, 0, 0);</string>
    <header>src/widgets/yerith-erp-line-edit.hpp</header>
   </customwidget>
   <customwidget>
-   <class>YerithDateTimeEdit</class>
-   <extends>QDateEdit</extends>
-   <header>src/widgets/yerith-erp-datetime-edit.hpp</header>
-  </customwidget>
-  <customwidget>
    <class>YerithComboBox</class>
    <extends>QComboBox</extends>
    <header>src/widgets/yerith-erp-combo-box.hpp</header>
@@ -32303,6 +32298,11 @@ background-color: rgb(0, 0, 0);</string>
    <class>YerithTextEdit</class>
    <extends>QTextEdit</extends>
    <header>src/widgets/yerith-erp-text-edit.hpp</header>
+  </customwidget>
+  <customwidget>
+   <class>YerithDateTimeEdit</class>
+   <extends>QDateEdit</extends>
+   <header>src/widgets/yerith-erp-datetime-edit.hpp</header>
   </customwidget>
   <customwidget>
    <class>YerithERPTabWidget</class>
