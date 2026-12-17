@@ -48,6 +48,8 @@ YerithCreerUnProgrammeDeFideliteClientsWindow::YerithCreerUnProgrammeDeFideliteC
 
     setup_select_configure_dbcolumn(YerithDatabase::PROGRAMMES_DE_FIDELITE_CLIENTS);
 
+    doubleSpinBox_creer_un_programme_de_fidelite_clients_pourcentage_du_rabais->setMinimum(0.0);
+
     doubleSpinBox_creer_un_programme_de_fidelite_clients_pourcentage_du_rabais->setMaximum(100.0);
 
     populateComboBoxes();

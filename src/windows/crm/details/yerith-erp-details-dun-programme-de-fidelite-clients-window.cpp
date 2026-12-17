@@ -38,6 +38,8 @@ YerithDetailsDunProgrammeDeFideliteClientsWindow::YerithDetailsDunProgrammeDeFid
 						.arg(COLOUR_RGB_STRING_YERITH_YELLOW_254_254_0,
 							 COLOUR_RGB_STRING_YERITH_BLACK_0_0_0);
 
+    doubleSpinBox_details_dun_programme_de_fidelite_clients_pourcentage_du_rabais->setMinimum(0.0);
+
     doubleSpinBox_details_dun_programme_de_fidelite_clients_pourcentage_du_rabais->setMaximum(100.0);
 
     doubleSpinBox_details_dun_programme_de_fidelite_clients_pourcentage_du_rabais->setYerithEnabled(false);

@@ -47,6 +47,8 @@ YerithDetailsDunGroupeDePaieWindow::YerithDetailsDunGroupeDePaieWindow()
     setup_Date_JOUR_de_Paye___GROUPBOX();
 
 
+    doubleSpinBox_details_DUN_GROUPE_DE_PAIE_pourcentage_du_rabais->setMinimum(0.0);
+
     doubleSpinBox_details_DUN_GROUPE_DE_PAIE_pourcentage_du_rabais->setMaximum(100.0);
 
     doubleSpinBox_details_DUN_GROUPE_DE_PAIE_pourcentage_du_rabais->setYerithEnabled(false);
@@ -558,11 +560,6 @@ void YerithDetailsDunGroupeDePaieWindow::showPayGroup_PROGRAM_DETAIL()
 
     comboBox_DETAILS_UN_GROUPE_DE_PAIE_localisation
 		->addItem(GET_SQL_RECORD_DATA(record, YerithDatabaseTableColumn::LOCALISATION));
-
-
-    doubleSpinBox_details_DUN_GROUPE_DE_PAIE_pourcentage_du_rabais
-		->setValue(GET_SQL_RECORD_DATA(record,
-									   YerithDatabaseTableColumn::POURCENTAGE_TAXES_IMPOSABLES).toDouble());
 
 
     textEdit_details_DUN_GROUPE_DE_PAIE_description
