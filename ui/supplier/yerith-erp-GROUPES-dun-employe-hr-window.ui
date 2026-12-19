@@ -1899,7 +1899,7 @@ selectionné</string>
      <property name="font">
       <font>
        <family>Accanthis ADF Std</family>
-       <pointsize>6</pointsize>
+       <pointsize>7</pointsize>
       </font>
      </property>
      <property name="sortingEnabled">
