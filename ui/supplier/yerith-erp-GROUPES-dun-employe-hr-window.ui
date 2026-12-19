@@ -1898,7 +1898,8 @@ selectionné</string>
      </property>
      <property name="font">
       <font>
-       <pointsize>8</pointsize>
+       <family>Accanthis ADF Std</family>
+       <pointsize>6</pointsize>
       </font>
      </property>
      <property name="sortingEnabled">
@@ -1911,24 +1912,15 @@ selectionné</string>
       <property name="text">
        <string>Désignation</string>
       </property>
-      <property name="textAlignment">
-       <set>AlignCenter</set>
-      </property>
      </column>
      <column>
       <property name="text">
        <string>GROUPE DE PAIE</string>
       </property>
-      <property name="textAlignment">
-       <set>AlignCenter</set>
-      </property>
      </column>
      <column>
       <property name="text">
        <string>Membres (Maximum)</string>
-      </property>
-      <property name="textAlignment">
-       <set>AlignCenter</set>
       </property>
      </column>
     </widget>
@@ -2428,9 +2420,9 @@ selectionné</string>
         <colorrole role="PlaceholderText">
          <brush brushstyle="SolidPattern">
           <color alpha="128">
-           <red>254</red>
-           <green>254</green>
-           <blue>0</blue>
+           <red>2</red>
+           <green>160</green>
+           <blue>70</blue>
           </color>
          </brush>
         </colorrole>
@@ -6491,9 +6483,9 @@ background-color: rgb(0, 0, 0); </string>
         <colorrole role="PlaceholderText">
          <brush brushstyle="SolidPattern">
           <color alpha="128">
-           <red>254</red>
-           <green>254</green>
-           <blue>0</blue>
+           <red>2</red>
+           <green>160</green>
+           <blue>70</blue>
           </color>
          </brush>
         </colorrole>
@@ -7535,9 +7527,9 @@ background-color: rgb(0, 0, 0); </string>
         <colorrole role="PlaceholderText">
          <brush brushstyle="SolidPattern">
           <color alpha="128">
-           <red>254</red>
-           <green>254</green>
-           <blue>0</blue>
+           <red>2</red>
+           <green>160</green>
+           <blue>70</blue>
           </color>
          </brush>
         </colorrole>
@@ -12096,7 +12088,7 @@ FOURNISSEURS</string>
      <x>0</x>
      <y>0</y>
      <width>800</width>
-     <height>16</height>
+     <height>17</height>
     </rect>
    </property>
    <property name="font">
