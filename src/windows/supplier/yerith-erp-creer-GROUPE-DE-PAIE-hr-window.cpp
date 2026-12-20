@@ -170,9 +170,6 @@ void YerithCreerUnGroupeDePaieWindow::populateComboBoxes()
 
 void YerithCreerUnGroupeDePaieWindow::setupLineEdits()
 {
-    lineEdit_creer_un_GroupeDePaie_jour_de_paie_du_mois
-        ->setValidator(&YerithUtils::jour_de_paie_du_mois_Validator);
-
     lineEdit_creer_un_GroupeDePaie_MONTANT_A_PAYER_MENSUEL_visualisation
         ->setYerithEnabled(false);
 
@@ -190,9 +187,6 @@ void YerithCreerUnGroupeDePaieWindow::reset_window_widgets_modification_Bit()
         ->Set_widget_modified(false);
 
     lineEdit_creer_un_GroupeDePaie_MONTANT_A_PAYER_MENSUEL_visualisation
-        ->Set_widget_modified(false);
-
-    lineEdit_creer_un_GroupeDePaie_jour_de_paie_du_mois
         ->Set_widget_modified(false);
 
     lineEdit_creer_un_GroupeDePaie_MONTANT_A_PAYER_MENSUEL
@@ -315,14 +309,11 @@ bool YerithCreerUnGroupeDePaieWindow::check_fields()
     bool GroupeDePaie_Ligne_BUDGETAIRE_de_paiement =
                         comboBox_creer_un_GroupeDePaie_ligne_budgetaire->checkField();
 
-    bool GroupeDePaie_JourDePaieVALIDE =
-            lineEdit_creer_un_GroupeDePaie_jour_de_paie_du_mois->checkField();
 
     bool GroupeDePaie_MONTANT_A_PAYER =
     		lineEdit_creer_un_GroupeDePaie_MONTANT_A_PAYER_MENSUEL->checkField();
 
-    result = GroupeDePaie_JourDePaieVALIDE                      &&
-             GroupeDePaie_description_for_payment_memo_notes    &&
+    result = GroupeDePaie_description_for_payment_memo_notes    &&
              GroupeDePaie_designation                           &&
     		 GroupeDePaie_Ligne_BUDGETAIRE_de_paiement          &&
     		 GroupeDePaie_MONTANT_A_PAYER;
@@ -336,8 +327,6 @@ void YerithCreerUnGroupeDePaieWindow::clear_all_fields()
     lineEdit_creer_un_GroupeDePaie_reference->clear();
 
     lineEdit_creer_un_GroupeDePaie_designation->clearField();
-
-    lineEdit_creer_un_GroupeDePaie_jour_de_paie_du_mois->clearField();
 
     lineEdit_creer_un_GroupeDePaie_MONTANT_A_PAYER_MENSUEL->clearField();
 
@@ -553,9 +542,6 @@ bool YerithCreerUnGroupeDePaieWindow::creerEnregistrerUnGroupeDePaieHr()
 
     record.setValue(YerithDatabaseTableColumn::DESCRIPTION_GROUPE_DE_PAIE_HR,
     				textEdit_creer_un_GroupeDePaie_description->toPlainText());
-
-    record.setValue(YerithDatabaseTableColumn::JOUR_DE_PAIE_DU_MOIS,
-                    lineEdit_creer_un_GroupeDePaie_jour_de_paie_du_mois->text().toDouble());
 
     record.setValue(YerithDatabaseTableColumn::MONTANT_A_PAYER_MENSUEL,
     				lineEdit_creer_un_GroupeDePaie_MONTANT_A_PAYER_MENSUEL->text().toDouble());

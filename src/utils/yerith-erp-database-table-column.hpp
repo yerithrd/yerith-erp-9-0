@@ -31,6 +31,10 @@ public:
 
     static void RETRANSLATE();
 
+    static const QString ANNEE;
+
+    static const QString MOIS;
+
     static const QString YRI_Not_PHYSICAL_ASSET_STOCK_DEPARTMENT;
 
     static const QString TYPE_DE_LIGNE_BUDGETAIRE;

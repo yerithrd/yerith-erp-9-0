@@ -96,20 +96,9 @@ protected:
     virtual void setupShortcuts();
 
 
-private slots:
-
-    bool Modify_Date_JOUR_de_Paye(bool AskConfirmation = true);
-
-    void Cancel__enregistrer___DATE_DE_PAYE();
-
-    void Enregistrer__DATE_DE_PAYE();
-
-
 private:
 
     void clear_all_fields();
-
-    void setup_Date_JOUR_de_Paye___GROUPBOX();
 
     void setupLineEdits();
 

@@ -13211,9 +13211,9 @@ ui_yerith-erp-paiements-window.h: ui/yerith-erp-paiements-window.ui \
 		/usr/lib/qt5/bin/uic \
 		src/widgets/yerith-erp-push-button.hpp \
 		src/widgets/yerith-erp-line-edit.hpp \
-		src/widgets/yerith-erp-datetime-edit.hpp \
 		src/widgets/yerith-erp-combo-box.hpp \
 		src/widgets/yerith-erp-text-edit.hpp \
+		src/widgets/yerith-erp-datetime-edit.hpp \
 		src/widgets/widgets-table/yerith-erp-tab-widget.hpp \
 		src/widgets/table-view/yerith-erp-paiements-table-view.hpp \
 		src/include/yerith-erp-9-0-software.text-configuration.hpp \
@@ -13271,6 +13271,56 @@ ui_yerith-erp-paiements-window.h: ui/yerith-erp-paiements-window.ui \
 		src/widgets/yerith-erp-combo-box.hpp \
 		src/dbus/YERITH_RUNTIME_VERIFIER.hpp \
 		src/IYRIruntimeverificationAdaptor_interface.h \
+		src/utils/yerith-erp-utils.hpp \
+		src/include/yerith-erp-9-0-software.text-configuration.hpp \
+		src/include/yerith-erp-9-0-definition-special-qt5.7-macro.hpp \
+		src/include/yerith-erp-9-0-definition-oo-class-operators.hpp \
+		src/include/yerith-erp-9-0-definition-initial-focus-searchbar.hpp \
+		src/include/yerith-erp-9-0-definition-file-folder.hpp \
+		src/include/yerith-erp-9-0-definition-user-manual.hpp \
+		src/include/yerith-erp-9-0-definition-format-date-time.hpp \
+		src/include/yerith-erp-9-0-definition-shortcut.hpp \
+		src/include/yerith-erp-9-0-definition-month.hpp \
+		src/include/yerith-erp-9-0-definition-colour-rgb.hpp \
+		src/utils/yerith-erp-spell-numbers.hpp \
+		src/utils/yerith-erp-client-account-sale-info.hpp \
+		src/utils/yerith-erp-database.hpp \
+		src/utils/yerith-erp-config.hpp \
+		src/utils/yerith-erp-database-table-column.hpp \
+		src/utils/yerith-erp-CANCEL-Modification-TIMING-Object.hpp \
+		src/widgets/yerith-erp-qmessage-box.hpp \
+		src/widgets/table-view/yerith-erp-table-view.hpp \
+		src/widgets/yerith-erp-qstandard-item-model.hpp \
+		src/utils/yerith-erp-sqltable-model.hpp \
+		src/utils/yerith-erp-service-stock-marchandise-data.hpp \
+		src/widgets/yerith-erp-combo-box.hpp \
+		src/dbus/YERITH_RUNTIME_VERIFIER.hpp \
+		src/IYRIruntimeverificationAdaptor_interface.h \
+		src/include/yerith-erp-9-0-software.text-configuration.hpp \
+		src/include/yerith-erp-9-0-definition-special-qt5.7-macro.hpp \
+		src/include/yerith-erp-9-0-definition-oo-class-operators.hpp \
+		src/include/yerith-erp-9-0-definition-initial-focus-searchbar.hpp \
+		src/include/yerith-erp-9-0-definition-file-folder.hpp \
+		src/include/yerith-erp-9-0-definition-user-manual.hpp \
+		src/include/yerith-erp-9-0-definition-format-date-time.hpp \
+		src/include/yerith-erp-9-0-definition-shortcut.hpp \
+		src/include/yerith-erp-9-0-definition-month.hpp \
+		src/include/yerith-erp-9-0-definition-colour-rgb.hpp \
+		src/utils/yerith-erp-utils.hpp \
+		src/utils/yerith-erp-spell-numbers.hpp \
+		src/utils/yerith-erp-client-account-sale-info.hpp \
+		src/utils/yerith-erp-database.hpp \
+		src/utils/yerith-erp-config.hpp \
+		src/utils/yerith-erp-database-table-column.hpp \
+		src/utils/yerith-erp-CANCEL-Modification-TIMING-Object.hpp \
+		src/widgets/yerith-erp-qmessage-box.hpp \
+		src/widgets/table-view/yerith-erp-table-view.hpp \
+		src/widgets/yerith-erp-qstandard-item-model.hpp \
+		src/utils/yerith-erp-sqltable-model.hpp \
+		src/utils/yerith-erp-service-stock-marchandise-data.hpp \
+		src/widgets/yerith-erp-combo-box.hpp \
+		src/dbus/YERITH_RUNTIME_VERIFIER.hpp \
+		src/IYRIruntimeverificationAdaptor_interface.h \
 		src/include/yerith-erp-9-0-software.text-configuration.hpp \
 		src/include/yerith-erp-9-0-definition-special-qt5.7-macro.hpp \
 		src/include/yerith-erp-9-0-definition-oo-class-operators.hpp \
@@ -13301,56 +13351,6 @@ ui_yerith-erp-paiements-window.h: ui/yerith-erp-paiements-window.ui \
 		src/IYRIruntimeverificationAdaptor_interface.h \
 		src/utils/windows/yerith-erp-abstract-class-yerithsearch-window.hpp \
 		src/widgets/yerith-erp-line-edit.hpp \
-		src/utils/yerith-erp-utils.hpp \
-		src/include/yerith-erp-9-0-software.text-configuration.hpp \
-		src/include/yerith-erp-9-0-definition-special-qt5.7-macro.hpp \
-		src/include/yerith-erp-9-0-definition-oo-class-operators.hpp \
-		src/include/yerith-erp-9-0-definition-initial-focus-searchbar.hpp \
-		src/include/yerith-erp-9-0-definition-file-folder.hpp \
-		src/include/yerith-erp-9-0-definition-user-manual.hpp \
-		src/include/yerith-erp-9-0-definition-format-date-time.hpp \
-		src/include/yerith-erp-9-0-definition-shortcut.hpp \
-		src/include/yerith-erp-9-0-definition-month.hpp \
-		src/include/yerith-erp-9-0-definition-colour-rgb.hpp \
-		src/utils/yerith-erp-spell-numbers.hpp \
-		src/utils/yerith-erp-client-account-sale-info.hpp \
-		src/utils/yerith-erp-database.hpp \
-		src/utils/yerith-erp-config.hpp \
-		src/utils/yerith-erp-database-table-column.hpp \
-		src/utils/yerith-erp-CANCEL-Modification-TIMING-Object.hpp \
-		src/widgets/yerith-erp-qmessage-box.hpp \
-		src/widgets/table-view/yerith-erp-table-view.hpp \
-		src/widgets/yerith-erp-qstandard-item-model.hpp \
-		src/utils/yerith-erp-sqltable-model.hpp \
-		src/utils/yerith-erp-service-stock-marchandise-data.hpp \
-		src/widgets/yerith-erp-combo-box.hpp \
-		src/dbus/YERITH_RUNTIME_VERIFIER.hpp \
-		src/IYRIruntimeverificationAdaptor_interface.h \
-		src/include/yerith-erp-9-0-software.text-configuration.hpp \
-		src/include/yerith-erp-9-0-definition-special-qt5.7-macro.hpp \
-		src/include/yerith-erp-9-0-definition-oo-class-operators.hpp \
-		src/include/yerith-erp-9-0-definition-initial-focus-searchbar.hpp \
-		src/include/yerith-erp-9-0-definition-file-folder.hpp \
-		src/include/yerith-erp-9-0-definition-user-manual.hpp \
-		src/include/yerith-erp-9-0-definition-format-date-time.hpp \
-		src/include/yerith-erp-9-0-definition-shortcut.hpp \
-		src/include/yerith-erp-9-0-definition-month.hpp \
-		src/include/yerith-erp-9-0-definition-colour-rgb.hpp \
-		src/utils/yerith-erp-utils.hpp \
-		src/utils/yerith-erp-spell-numbers.hpp \
-		src/utils/yerith-erp-client-account-sale-info.hpp \
-		src/utils/yerith-erp-database.hpp \
-		src/utils/yerith-erp-config.hpp \
-		src/utils/yerith-erp-database-table-column.hpp \
-		src/utils/yerith-erp-CANCEL-Modification-TIMING-Object.hpp \
-		src/widgets/yerith-erp-qmessage-box.hpp \
-		src/widgets/table-view/yerith-erp-table-view.hpp \
-		src/widgets/yerith-erp-qstandard-item-model.hpp \
-		src/utils/yerith-erp-sqltable-model.hpp \
-		src/utils/yerith-erp-service-stock-marchandise-data.hpp \
-		src/widgets/yerith-erp-combo-box.hpp \
-		src/dbus/YERITH_RUNTIME_VERIFIER.hpp \
-		src/IYRIruntimeverificationAdaptor_interface.h \
 		src/utils/yerith-erp-utils.hpp \
 		src/include/yerith-erp-9-0-software.text-configuration.hpp \
 		src/include/yerith-erp-9-0-definition-special-qt5.7-macro.hpp \

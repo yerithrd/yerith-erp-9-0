@@ -14,6 +14,10 @@
 QMap<QString, QString> YerithDatabaseTableColumn::_tableColumnToUserViewString;
 
 
+const QString YerithDatabaseTableColumn::ANNEE("ANNEE");
+
+const QString YerithDatabaseTableColumn::MOIS("MOIS");
+
 const QString YerithDatabaseTableColumn::YRI_Not_PHYSICAL_ASSET_STOCK_DEPARTMENT("yri_Not_PHYSICAL_ASSET_STOCK_department");
 
 const QString YerithDatabaseTableColumn::TYPE_DE_LIGNE_BUDGETAIRE("type_de_ligne_budgetaire");

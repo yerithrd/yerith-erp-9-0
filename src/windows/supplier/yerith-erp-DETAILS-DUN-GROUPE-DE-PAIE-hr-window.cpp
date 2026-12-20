@@ -43,10 +43,6 @@ YerithDetailsDunGroupeDePaieWindow::YerithDetailsDunGroupeDePaieWindow()
                      COLOUR_RGB_STRING_YERITH_BLACK_0_0_0);
 
 
-
-    setup_Date_JOUR_de_Paye___GROUPBOX();
-
-
     doubleSpinBox_details_DUN_GROUPE_DE_PAIE_pourcentage_du_rabais->setMinimum(0.0);
 
     doubleSpinBox_details_DUN_GROUPE_DE_PAIE_pourcentage_du_rabais->setMaximum(100.0);
@@ -59,10 +55,6 @@ YerithDetailsDunGroupeDePaieWindow::YerithDetailsDunGroupeDePaieWindow()
 
     textEdit_details_DUN_GROUPE_DE_PAIE_description->setYerithEnabled(false);
 
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionModifierLeJourDEPAYE, false);
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionAnnulerLENREGISTREMENTDuJourDEPAYE, false);
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionEnregistrerLeJourDEPAYE, false);
-
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionChanger_utilisateur, false);
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionDeconnecter_utilisateur, false);
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionRETOUR, false);
@@ -72,32 +64,11 @@ YerithDetailsDunGroupeDePaieWindow::YerithDetailsDunGroupeDePaieWindow()
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionMenuFOURNISSEURS, false);
 
 
-    pushButton_annuler_lenregistrement_du_jour_de_paye->disable(this);
-    pushButton_modifier_le_jour_de_paye->disable(this);
-    pushButton_enregistrer->disable(this);
     pushButton_menu_fournisseurs->disable(this);
     pushButton_RETOUR->disable(this);
 
 
     /** Menu actions */
-    connect(actionModifierLeJourDEPAYE,
-            SIGNAL(triggered()),
-            this,
-            SLOT(Modify_Date_JOUR_de_Paye()));
-
-
-    connect(actionAnnulerLENREGISTREMENTDuJourDEPAYE,
-            SIGNAL(triggered()),
-            this,
-            SLOT(Cancel__enregistrer___DATE_DE_PAYE()));
-
-
-    connect(actionEnregistrerLeJourDEPAYE,
-            SIGNAL(triggered()),
-            this,
-            SLOT(Enregistrer__DATE_DE_PAYE()));
-
-
 
     connect(actionChanger_utilisateur, SIGNAL(triggered()), this, SLOT(changer_utilisateur()));
     connect(actionAppeler_aide, SIGNAL(triggered()), this, SLOT(help()));
@@ -122,9 +93,6 @@ YerithDetailsDunGroupeDePaieWindow::YerithDetailsDunGroupeDePaieWindow()
 #endif
 
 
-    setup_Date_JOUR_de_Paye___GROUPBOX();
-
-
     setupShortcuts();
 }
 
@@ -132,174 +100,6 @@ YerithDetailsDunGroupeDePaieWindow::YerithDetailsDunGroupeDePaieWindow()
 YerithDetailsDunGroupeDePaieWindow::~YerithDetailsDunGroupeDePaieWindow()
 {
     delete _logger;
-}
-
-
-bool YerithDetailsDunGroupeDePaieWindow::Modify_Date_JOUR_de_Paye(bool AskConfirmation /* = true */)
-{
-    if (AskConfirmation)
-    {
-        QString retMsg;
-
-        retMsg = QObject::tr("Souhaitez Vous continuer avec la "
-                             "modification de la date de payement "
-                             "des salaires du groupe de paye : \"%1\" ?")
-                    .arg(_Nom_du_groupe_de_PAYE);
-
-        if (QMessageBox::Ok ==
-                YerithQMessageBox::question(this,
-                                            QObject::tr("CONTINUER avec 1 modification de la date de PAYE"),
-                                            retMsg,
-                                            QMessageBox::Cancel,
-                                            QMessageBox::Ok))
-        {
-            _Cancel_MODIFICATION_request_Object
-                ->Set_Currently_performing_modifications(true);
-        }
-        else
-        {
-            YerithQMessageBox::information(this,
-                                           QObject::tr("ANNULER avec 1 modification de la date de PAYE"),
-                                           QObject::tr("Vous avez annulé la modification de la date de PAYE !"),
-                                           QMessageBox::Ok);
-
-            _Cancel_MODIFICATION_request_Object
-                ->Set_Currently_performing_modifications(false);
-
-            return false;
-        }
-    }
-
-
-    if (_Cancel_MODIFICATION_request_Object->Is_Currently_performing_modifications())
-    {
-        lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye
-            ->setEnabled(true);
-    }
-    else
-    {
-        lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye
-            ->setEnabled(false);
-    }
-
-
-    return _Cancel_MODIFICATION_request_Object
-                ->Is_Currently_performing_modifications();
-}
-
-
-void YerithDetailsDunGroupeDePaieWindow::Cancel__enregistrer___DATE_DE_PAYE()
-{
-    _Cancel_MODIFICATION_request_Object
-        ->set_First__MODIFICATION_CANCELLATION_MESSAGE
-        (QObject::tr("VOUS étiez entrain de modifier 1 groupe de paye.\n"
-                     "Souhaiter vous annuler\n"
-                     "ceci en sortant de cette fenêtre du programme ?"));
-
-    _Cancel_MODIFICATION_request_Object
-        ->Set_Acceptation_Confirmation__MODIFICATION_CANCELLATION_MESSAGE
-        (QObject::tr("Vous avez annulé(e) 1 modification d'1 groupe de paye !"));
-
-    _Cancel_MODIFICATION_request_Object
-        ->Set_Window__MODIFICATION_CANCELLATION_TITLE
-        (QObject::tr("ANNULER 1 modification d'1 groupe de paye !"));
-
-
-    if (Is___YERITH_Cancellation_Request_Modification_Needed_NOW())
-    {
-        _Cancel_MODIFICATION_request_Object
-        ->yri_Cancel__ALL__modifications_On_This_Window_Frame_PAGE();
-
-        MACRO___CHECK__goto_Exit_anyway_this_window_Frame(_Cancel_MODIFICATION_request_Object)
-    }
-    else
-    {
-        MACRO___GOTO_LABEL___EXIT_ANYWAY_window_frame()
-
-        _Cancel_MODIFICATION_request_Object
-            ->Set_Currently_performing_modifications(false);
-
-
-        lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye
-            ->setEnabled(false);
-
-
-        clear_all_fields();
-
-        YerithWindowsCommons::rendreInvisible();
-    }
-}
-
-
-void YerithDetailsDunGroupeDePaieWindow::Enregistrer__DATE_DE_PAYE()
-{
-    QString retMsg;
-
-    retMsg = QObject::tr("Souhaitez Vous continuer avec "
-                         "L'ENREGISTREMENT de la date de payement "
-                         "des salaires du groupe de paye : \"%1\" ?")
-                .arg(_Nom_du_groupe_de_PAYE);
-
-
-    if (QMessageBox::Ok ==
-            YerithQMessageBox::question(this,
-                                        QObject::tr("CONTINUER avec L'ENREGISTREMENT de la date de PAYE"),
-                                        retMsg,
-                                        QMessageBox::Cancel,
-                                        QMessageBox::Ok))
-    {
-    }
-    else
-    {
-        Cancel__enregistrer___DATE_DE_PAYE();
-
-        return ;
-    }
-
-
-    YERITH_ERP_3_0_START_DATABASE_TRANSACTION;
-
-    if (! _Cancel_MODIFICATION_request_Object->Is_Currently_performing_modifications())
-    {
-        YerithQMessageBox::information(this,
-                                       QObject::tr("ANNULER L'ENREGISTREMENT de la date de PAYE"),
-                                       QObject::tr("Vous avez annulé L'ENREGISTREMENT de la date de PAYE !"),
-                                       QMessageBox::Ok);
-
-        return ;
-    }
-
-
-    lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye
-        ->setEnabled(false);
-
-
-    QSqlRecord record;
-
-    _allWindows->_GROUPES_DE_PAIE_Window->SQL_QUERY_YERITH_TABLE_VIEW_LAST_SELECTED_ROW(record);
-
-    QString PayGroup_designation = GET_SQL_RECORD_DATA(record,
-                                                       YerithDatabaseTableColumn::DESIGNATION);
-
-    QString jour_LINEEDIT_de_paye = lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye->text();
-
-    record.setValue(YerithDatabaseTableColumn::DATE_JOUR_DE_PAYE,
-                    jour_LINEEDIT_de_paye);
-
-
-    bool success =_allWindows->_GROUPES_DE_PAIE_Window
-                        ->SQL_UPDATE_YERITH_TABLE_VIEW_LAST_SELECTED_ROW(record);
-
-    if (success)
-    {
-        Set_Succeeded_INSERTION_to_DB_Tables_Bit(true);
-
-
-        lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye
-            ->setText(jour_LINEEDIT_de_paye);
-    }
-
-    YERITH_ERP_3_0_COMMIT_DATABASE_TRANSACTION;
 }
 
 
@@ -311,7 +111,6 @@ void YerithDetailsDunGroupeDePaieWindow::clear_all_fields()
 
     tableWidget_details_dun_groupe_de_paie_groupes_demployes_participants->yerithClearTableWidgetContent();
 
-    lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye->clearField();
     lineEdit_details_DUN_GROUPE_DE_PAIE_reference->clearField();
     lineEdit_details_DUN_GROUPE_DE_PAIE_designation->clearField();
     lineEdit_details_dun_GroupeDePaie_MONTANT_A_PAYER->clearField();
@@ -322,19 +121,8 @@ void YerithDetailsDunGroupeDePaieWindow::clear_all_fields()
 }
 
 
-void YerithDetailsDunGroupeDePaieWindow::setup_Date_JOUR_de_Paye___GROUPBOX()
-{
-    lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye
-        ->setText(QString::number(31));
-
-
-    lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye->setYerithEnabled(false);
-}
-
-
 void YerithDetailsDunGroupeDePaieWindow::setupLineEdits()
 {
-    lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye->setYerithEnabled(false);
     lineEdit_details_DUN_GROUPE_DE_PAIE_reference->setYerithEnabled(false);
     lineEdit_details_DUN_GROUPE_DE_PAIE_designation->setYerithEnabled(false);
     lineEdit_details_DUN_GROUPE_DE_PAIE_ligne_budgetaire->setYerithEnabled(false);
@@ -344,10 +132,6 @@ void YerithDetailsDunGroupeDePaieWindow::setupLineEdits()
 
 void YerithDetailsDunGroupeDePaieWindow::definirPasDeRole()
 {
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionModifierLeJourDEPAYE, false);
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionAnnulerLENREGISTREMENTDuJourDEPAYE, false);
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionEnregistrerLeJourDEPAYE, false);
-
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionChanger_utilisateur, false);
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionDeconnecter_utilisateur, false);
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionRETOUR, false);
@@ -357,9 +141,6 @@ void YerithDetailsDunGroupeDePaieWindow::definirPasDeRole()
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionMenuFOURNISSEURS, false);
 
 
-    pushButton_annuler_lenregistrement_du_jour_de_paye->disable(this);
-    pushButton_modifier_le_jour_de_paye->disable(this);
-    pushButton_enregistrer->disable(this);
     pushButton_menu_fournisseurs->disable(this);
     pushButton_RETOUR->disable(this);
 }
@@ -367,10 +148,6 @@ void YerithDetailsDunGroupeDePaieWindow::definirPasDeRole()
 
 void YerithDetailsDunGroupeDePaieWindow::definirManager()
 {
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionModifierLeJourDEPAYE, true);
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionAnnulerLENREGISTREMENTDuJourDEPAYE, true);
-    YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionEnregistrerLeJourDEPAYE, true);
-
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionChanger_utilisateur, true);
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionDeconnecter_utilisateur, true);
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionRETOUR, true);
@@ -380,9 +157,6 @@ void YerithDetailsDunGroupeDePaieWindow::definirManager()
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionMenuFOURNISSEURS, true);
 
 
-    pushButton_annuler_lenregistrement_du_jour_de_paye->enable(this, SLOT(Cancel__enregistrer___DATE_DE_PAYE()));
-    pushButton_modifier_le_jour_de_paye->enable(this, SLOT(Modify_Date_JOUR_de_Paye()));
-    pushButton_enregistrer->enable(this, SLOT(Enregistrer__DATE_DE_PAYE()));
     pushButton_menu_fournisseurs->enable(this, SLOT(fournisseurs()));
     pushButton_RETOUR->enable(this, SLOT(GROUPES_DE_PAIE_hr()));
 }
@@ -397,8 +171,6 @@ void YerithDetailsDunGroupeDePaieWindow::rendreInvisible()
         _Nom_du_groupe_de_PAYE.clear();
 
         comboBox_DETAILS_UN_GROUPE_DE_PAIE_localisation->clear();
-
-        setup_Date_JOUR_de_Paye___GROUPBOX();
 
         YerithWindowsCommons::rendreInvisible();
     }
@@ -440,8 +212,6 @@ void YerithDetailsDunGroupeDePaieWindow::rendreInvisible()
 
             comboBox_DETAILS_UN_GROUPE_DE_PAIE_localisation->clear();
 
-            setup_Date_JOUR_de_Paye___GROUPBOX();
-
 
             clear_all_fields();
 
@@ -469,8 +239,6 @@ void YerithDetailsDunGroupeDePaieWindow::
 
     //qDebug() << "++ last selected row: " << YerithERPWindows::get_last_lister_selected_row_db_ID();
 
-    setup_Date_JOUR_de_Paye___GROUPBOX();
-
     showPayGroup_PROGRAM_DETAIL();
 
     YERITH_set_windowName_TRANSLATED(YerithMainWindow::get_TRANSLATED_WindowName("DÉTAILS D'UN GROUPE DE PAIE"),
@@ -486,8 +254,6 @@ void YerithDetailsDunGroupeDePaieWindow::showPayGroup_PROGRAM_DETAIL()
 {
     QSqlRecord record;
 
-
-    QString DATE_JOUR_de_PAYE_string;
 
     QString designation_GROUPE_DE_PAIE;
 
@@ -505,10 +271,6 @@ void YerithDetailsDunGroupeDePaieWindow::showPayGroup_PROGRAM_DETAIL()
     lineEdit_details_DUN_GROUPE_DE_PAIE_reference
 		->setText(GET_SQL_RECORD_DATA(record,
 									  YerithDatabaseTableColumn::REFERENCE_GROUPE_DE_PAIE_hr));
-
-    DATE_JOUR_de_PAYE_string =
-        GET_SQL_RECORD_DATA(record,
-                            YerithDatabaseTableColumn::JOUR_DE_PAIE_DU_MOIS);
 
 
     designation_GROUPE_DE_PAIE =
@@ -548,14 +310,6 @@ void YerithDetailsDunGroupeDePaieWindow::showPayGroup_PROGRAM_DETAIL()
 
     lineEdit_details_dun_GroupeDePaie_MONTANT_A_PAYER
 		->setText(GET_CURRENCY_STRING_NUM(montant_a_payer.toDouble()));
-
-
-    lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye
-        ->setText(DATE_JOUR_de_PAYE_string);
-
-
-    QDEBUG_STRING_OUTPUT_2("DATE_JOUR_de_PAYE_string",
-                            DATE_JOUR_de_PAYE_string);
 
 
     comboBox_DETAILS_UN_GROUPE_DE_PAIE_localisation
@@ -628,7 +382,6 @@ void YerithDetailsDunGroupeDePaieWindow::reset_window_widgets_modification_Bit()
 
     //tableWidget_details_dun_groupe_de_paie_groupes_demployes_participants->Set_widget_modified(false);
 
-    lineEdit_details_DUN_GROUPE_DE_PAIE_date_de_paye->Set_widget_modified(false);
     lineEdit_details_DUN_GROUPE_DE_PAIE_reference->Set_widget_modified(false);
     lineEdit_details_DUN_GROUPE_DE_PAIE_designation->Set_widget_modified(false);
     lineEdit_details_dun_GroupeDePaie_MONTANT_A_PAYER->Set_widget_modified(false);
