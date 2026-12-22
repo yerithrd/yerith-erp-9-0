@@ -975,6 +975,8 @@ bool YerithGROUPES_DUN_EMPLOYE_Window::EXECUTER_handle_MANUAL_pay_for_selected_P
                     .arg(DATE_TO_STRING(GET_CURRENT_DATE),
                          payment_processing_info_IN_Out._nom_entreprise);
 
+            payment_processing_info_IN_Out._reference.truncate(50);
+
 
             payment_processing_info_IN_Out._designation =
                 payment_processing_info_IN_Out._reference;
