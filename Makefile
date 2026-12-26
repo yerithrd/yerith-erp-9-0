@@ -7274,7 +7274,6 @@ qrc_yerith-erp-9-0.cpp: yerith-erp-9-0.qrc \
 		yerith-erp-9-0-templates/FR_template-comptes-clients.tex \
 		yerith-erp-9-0-templates/FR_template-sortie-des-stocks-grand.tex \
 		yerith-erp-9-0-templates/FR_template-lister-stock.tex \
-		yerith-erp-9-0-templates/YERITH-ERP-3D-BARDIAG-TEMPLATE.tex \
 		yerith-erp-9-0-templates/FR_template_GROUPES_DUN_CLIENT.tex \
 		yerith-erp-9-0-templates/EN_template_PAY_GROUP_LISTING.tex \
 		yerith-erp-9-0-templates/FR_template-lister-programmes-de-fidelite-clients.tex \

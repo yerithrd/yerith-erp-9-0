@@ -603,16 +603,6 @@ public slots:
 
     void analyse_comparee_jour_semaine_VENTES_BENEFICES();
 
-
-    void GEN_THREE_DIMENSION_analyse_comparee_jour_semaine_ACHATS_VENTES(QString
-                                                                         yerithFiltre,
-                                                                         const
-                                                                         QString &
-                                                                         textFromLineEditEvolutionSujets,
-                                                                         const
-                                                                         QString &
-                                                                         comboBoxEvolutionObjetsCurrentText);
-
     void analyse_comparee_jour_semaine_ACHATS_VENTES();
 
 
@@ -823,8 +813,6 @@ private:
 
     unsigned int _csvFileItemSize;
     unsigned int _startYear;
-
-    bool _GENERATE_THREE_D_BARD_DIAGRAM;
 
     YerithSqlTableModel *_curStocksVenduTableModel;
 };

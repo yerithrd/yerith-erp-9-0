@@ -122,7 +122,6 @@ YerithTableauxDeBordWindow::YerithTableauxDeBordWindow()
  _objetClientLastIndex(-1),
  _csvFileItemSize(0),
  _startYear(0),
- _GENERATE_THREE_D_BARD_DIAGRAM(false),
  _curStocksVenduTableModel(&_allWindows->getSqlTableModel_stocks_vendu())
 {
     _windowName = QString("%1 - %2")
@@ -525,9 +524,6 @@ void YerithTableauxDeBordWindow::handleTabChanged(int index)
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionExporter_au_format_csv,
                                            false);
 
-    _GENERATE_THREE_D_BARD_DIAGRAM = false;
-
-
     QObject::disconnect(actionGenererPDF, 0, 0, 0);
 
     QObject::disconnect(actionReinitialiserRecherche, 0, 0, 0);
@@ -929,7 +925,6 @@ void YerithTableauxDeBordWindow::setupTab_BILAN_COMPTABLE()
 
 void YerithTableauxDeBordWindow::rendreInvisible()
 {
-    _GENERATE_THREE_D_BARD_DIAGRAM = false;
     YerithWindowsCommons::rendreInvisible();
 }
 
@@ -2579,20 +2574,25 @@ void YerithTableauxDeBordWindow::changeLineEditEvolutionObjetsTextSetup(const
     if (YerithUtils::isEqualCaseInsensitive(comboBoxEvolutionObjetsCurrentText,
                                             YerithTableauxDeBordWindow::OBJET_ARTICLES))
     {
-        comboBox_evolution_objets_value->populateComboBoxRawString
-        (YerithDatabase::MARCHANDISES, YerithDatabaseTableColumn::DESIGNATION,
-         QString("%1 = 0").arg(YerithDatabaseTableColumn::IS_SERVICE));
+        comboBox_evolution_objets_value
+            ->populateComboBoxRawString(YerithDatabase::MARCHANDISES,
+                                        YerithDatabaseTableColumn::DESIGNATION,
+                                        QString("%1 = 0")
+                                            .arg(YerithDatabaseTableColumn::IS_SERVICE));
+
         checkBox_analyse_comparee->setYerithEnabled(true);
     }
     else if (YerithUtils::isEqualCaseInsensitive
              (comboBoxEvolutionObjetsCurrentText,
               YerithTableauxDeBordWindow::OBJET_CAISSIERS))
     {
-        comboBox_evolution_objets_value->populateComboBoxRawString
-        (YerithDatabase::USERS, YerithDatabaseTableColumn::NOM_COMPLET,
-         QString("%1 != %2").arg(YerithDatabaseTableColumn::ROLE,
-                                 QString::number
-                                 (YerithUtils::ROLE_ADMINISTRATEUR)));
+        comboBox_evolution_objets_value
+            ->populateComboBoxRawString(YerithDatabase::USERS,
+                                        YerithDatabaseTableColumn::NOM_COMPLET,
+                                        QString("%1 != %2")
+                                            .arg(YerithDatabaseTableColumn::ROLE,
+                                        QString::number(YerithUtils::ROLE_ADMINISTRATEUR)));
+
         checkBox_analyse_comparee->setYerithEnabled(true);
     }
     else if (YerithUtils::isEqualCaseInsensitive
