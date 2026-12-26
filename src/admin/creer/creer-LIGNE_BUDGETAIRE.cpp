@@ -118,9 +118,10 @@ bool YerithAdminCreateWindow::creer_ligne_budgetaire()
                                        retMsg);
 
         clear_LIGNE_BUDGETAIRE_all_fields();
-        rendreInvisible();
 
         _allWindows->_adminListerWindow->rendreVisible(SUJET_ACTION_ligne_budgetaire);
+
+        rendreInvisible();
 
         return true;
     }
