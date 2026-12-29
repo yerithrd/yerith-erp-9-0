@@ -578,7 +578,7 @@ void YerithGROUPES_DUN_EMPLOYE_Window::handle_DATE_DEBUT_et_DATE_FIN_dappartenan
     if (is_Enddate__IS__Later_Than___Begindate())
     {
         pushButton_MANUAL_pay_whole_salary->setVisible(true);
-        pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(true);
+//        pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(true);
     }
     else
     {
@@ -905,7 +905,7 @@ void YerithGROUPES_DUN_EMPLOYE_Window::handle_activer_DATES_DAPPARTENANCE(int st
         if (is_Enddate__IS__Later_Than___Begindate())
         {
             pushButton_MANUAL_pay_whole_salary->setVisible(true);
-            pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(true);
+//            pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(true);
         }
         else
         {
@@ -918,9 +918,9 @@ void YerithGROUPES_DUN_EMPLOYE_Window::handle_activer_DATES_DAPPARTENANCE(int st
 
 bool YerithGROUPES_DUN_EMPLOYE_Window::EXECUTER_handle_MANUAL_pay()
 {
-    QDEBUG_STRING_OUTPUT_2_N("_somme_SALAIRE_CUMULE_A_DATE", _somme_SALAIRE_CUMULE_A_DATE);
-
-    QDEBUG_STRING_OUTPUT_2("_groupes_salariaux", _groupes_salariaux);
+//    QDEBUG_STRING_OUTPUT_2_N("_somme_SALAIRE_CUMULE_A_DATE", _somme_SALAIRE_CUMULE_A_DATE);
+//
+//    QDEBUG_STRING_OUTPUT_2("_groupes_salariaux", _groupes_salariaux);
 
     QString msgPayerManuellement =
         QObject::tr("Exécuter 1 paye manuelle pour l'employé(e) : \"%1\" ?")
