@@ -126,6 +126,7 @@ YerithGROUPES_DUN_EMPLOYE_Window::YerithGROUPES_DUN_EMPLOYE_Window()
     YERITH_ERP_WRAPPER_QACTION_SET_ENABLED(actionQui_suis_je, false);
 
 
+    pushButton_MANUAL_pay_whole_salary->disable(this);
     pushButton_MANUAL_pay_for_selected_PAY_GROUP->disable(this);
 
 
@@ -576,10 +577,12 @@ void YerithGROUPES_DUN_EMPLOYE_Window::handle_DATE_DEBUT_et_DATE_FIN_dappartenan
 
     if (is_Enddate__IS__Later_Than___Begindate())
     {
+        pushButton_MANUAL_pay_whole_salary->setVisible(true);
         pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(true);
     }
     else
     {
+        pushButton_MANUAL_pay_whole_salary->setVisible(false);
         pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(false);
     }
 }
@@ -888,6 +891,7 @@ void YerithGROUPES_DUN_EMPLOYE_Window::handle_activer_DATES_DAPPARTENANCE(int st
 
         dateEdit_groupe_dun_employe_date_end->setYerithEnabled(true);
 
+        pushButton_MANUAL_pay_whole_salary->setVisible(false);
         pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(false);
     }
     else
@@ -900,13 +904,96 @@ void YerithGROUPES_DUN_EMPLOYE_Window::handle_activer_DATES_DAPPARTENANCE(int st
 
         if (is_Enddate__IS__Later_Than___Begindate())
         {
+            pushButton_MANUAL_pay_whole_salary->setVisible(true);
             pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(true);
         }
         else
         {
+            pushButton_MANUAL_pay_whole_salary->setVisible(false);
             pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(false);
         }
     }
+}
+
+
+bool YerithGROUPES_DUN_EMPLOYE_Window::EXECUTER_handle_MANUAL_pay()
+{
+    QDEBUG_STRING_OUTPUT_2_N("_somme_SALAIRE_CUMULE_A_DATE", _somme_SALAIRE_CUMULE_A_DATE);
+
+    QDEBUG_STRING_OUTPUT_2("_groupes_salariaux", _groupes_salariaux);
+
+    QString msgPayerManuellement =
+        QObject::tr("Exécuter 1 paye manuelle pour l'employé(e) : \"%1\" ?")
+            .arg(_curEMPLOYEE_NOM_ENTREPRISE);
+
+    if (QMessageBox::Cancel ==
+            YerithQMessageBox::question(this,
+                                        QObject::tr("Payer (manuellement) 1 employé(e)"),
+                                        msgPayerManuellement,
+                                        QMessageBox::Cancel,
+                                        QMessageBox::Ok))
+    {
+        return false;
+    }
+
+
+    if (_somme_SALAIRE_CUMULE_A_DATE > 0)
+    {
+        YerithERPPaymentProcessingInformation payment_processing_info_IN_Out;
+
+        payment_processing_info_IN_Out._nom_entreprise = _curEMPLOYEE_NOM_ENTREPRISE;
+
+
+        payment_processing_info_IN_Out._reference =
+        QString("%1-SALAIRE-%2")
+        .arg(DATE_TO_STRING(GET_CURRENT_DATE),
+             payment_processing_info_IN_Out._nom_entreprise);
+
+        payment_processing_info_IN_Out._reference.truncate(50);
+
+        payment_processing_info_IN_Out._designation =
+        payment_processing_info_IN_Out._reference;
+
+        payment_processing_info_IN_Out._type_de_paiement = YerithUtils::DECAISSEMENT_PAYEMENT_SALAIRE;
+
+
+        payment_processing_info_IN_Out._NOTES =
+        QObject::tr("PAYEMENT DU SALAIRE pour l'employé(e) '%1' \n\n"
+                    "Groupes salariaux: %2.")
+        .arg(_curEMPLOYEE_NOM_ENTREPRISE,
+             _groupes_salariaux);
+
+
+        payment_processing_info_IN_Out._montant_paye = _somme_SALAIRE_CUMULE_A_DATE;
+
+        bool is_supplier_payment = true;
+
+        bool payment_SUCCESS =
+            payment_processing_info_IN_Out
+                .save_Human_RESOURCE_payment_info_record(is_supplier_payment,
+                                                         _curEMPLOYEE_NOM_ENTREPRISE);
+
+        if (payment_SUCCESS)
+        {
+            YerithQMessageBox::information(this,
+                                           QObject::tr("PAIEMENT MANUEL du salaire"),
+                                           QObject::tr("PAIEMENT MANUEL du salaire Pour "
+                                                   " L'employé '%1' effectué avec SUCCÈS !")
+                                           .arg(_curEMPLOYEE_NOM_ENTREPRISE));
+        }
+        else
+        {
+            YerithQMessageBox::warning(this,
+                                       QObject::tr("PAIEMENT MANUEL du salaire"),
+                                       QObject::tr("échec du PAIEMENT MANUEL affecté Pour "
+                                                   "L'employé '%1' !")
+                                       .arg(_curEMPLOYEE_NOM_ENTREPRISE));
+        }
+
+        return true;
+    }
+
+    return false;
 }
 
 
@@ -1202,6 +1289,7 @@ void YerithGROUPES_DUN_EMPLOYE_Window::handle_VALIDER_button()
 
 void YerithGROUPES_DUN_EMPLOYE_Window::handle_payer_manuellement_Button()
 {
+    pushButton_MANUAL_pay_whole_salary->disable(this);
     pushButton_MANUAL_pay_for_selected_PAY_GROUP->disable(this);
 
     if (! is_Enddate__IS__Later_Than___Begindate())
@@ -1212,14 +1300,19 @@ void YerithGROUPES_DUN_EMPLOYE_Window::handle_payer_manuellement_Button()
     {
         if (tableWidget_Groupes_Dun_Employe->rowCount() <= 0)
         {
+            pushButton_MANUAL_pay_whole_salary->setVisible(false);
             pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(false);
         }
         else
         {
-            pushButton_MANUAL_pay_for_selected_PAY_GROUP
-                ->enable(this, SLOT(handle_MANUAL_pay_for_selected_PAY_GROUP_button()));
+            pushButton_MANUAL_pay_whole_salary
+                ->enable(this, SLOT(handle_MANUAL_pay()));
 
-            pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(true);
+//            pushButton_MANUAL_pay_for_selected_PAY_GROUP
+//                ->enable(this, SLOT(handle_MANUAL_pay_for_selected_PAY_GROUP_button()));
+
+            pushButton_MANUAL_pay_whole_salary->setVisible(true);
+//            pushButton_MANUAL_pay_for_selected_PAY_GROUP->setVisible(true);
         }
     }
 }
@@ -1830,6 +1923,7 @@ void YerithGROUPES_DUN_EMPLOYE_Window::afficher_tous_les_groupes_DUN_EMPLOYE_hr(
 
     YerithERPCalculSalaireEMPLOYE CHECK_VALIDITY_DATES_for_belonging_of_EMPLOYEE;
 
+    _groupes_salariaux.clear();
 
     for (int k = 0; k < allEmployeeGroups.size(); ++k)
     {
@@ -1857,6 +1951,9 @@ void YerithGROUPES_DUN_EMPLOYE_Window::afficher_tous_les_groupes_DUN_EMPLOYE_hr(
 
                 current_EMPLOYEE_PAY_GROUP =
                                 aSqlGroupTableModelQUERY.value(1).toString();
+
+                _groupes_salariaux = _groupes_salariaux
+                                        .append(QString("\"%1\"; ").arg(current_EMPLOYEE_PAY_GROUP));
 
                 maximum_de_membres = aSqlGroupTableModelQUERY.value(2).toString();
 
@@ -2052,6 +2149,8 @@ void YerithGROUPES_DUN_EMPLOYE_Window::rendreInvisible()
 {
     _map_GROUPE_SELECTIONNE__to__pay_group_description_for_payment_MEMO_Notes.clear();
 
+    _groupes_salariaux.clear();
+
     _map_GROUPE_SELECTIONNE__to__salaire.clear();
 
     _somme_SALAIRE_CUMULE_A_DATE = 0.0;
@@ -2188,11 +2287,15 @@ void YerithGROUPES_DUN_EMPLOYE_Window::definirManager()
 
     if (is_Enddate__IS__Later_Than___Begindate())
     {
-        pushButton_MANUAL_pay_for_selected_PAY_GROUP
-            ->enable(this, SLOT(handle_MANUAL_pay_for_selected_PAY_GROUP_button()));
+        pushButton_MANUAL_pay_whole_salary
+            ->enable(this, SLOT(handle_MANUAL_pay()));
+
+//        pushButton_MANUAL_pay_for_selected_PAY_GROUP
+//            ->enable(this, SLOT(handle_MANUAL_pay_for_selected_PAY_GROUP_button()));
     }
     else
     {
+        pushButton_MANUAL_pay_whole_salary->disable(this);
         pushButton_MANUAL_pay_for_selected_PAY_GROUP->disable(this);
     }
 
@@ -2230,6 +2333,7 @@ void YerithGROUPES_DUN_EMPLOYE_Window::definirVendeur()
     comboBox_Groupes_Dun_Employe_recherche->setVisible(false);
 
 
+    pushButton_MANUAL_pay_whole_salary->disable(this);
     pushButton_MANUAL_pay_for_selected_PAY_GROUP->disable(this);
 
 
@@ -2266,6 +2370,7 @@ void YerithGROUPES_DUN_EMPLOYE_Window::definirPasDeRole()
     comboBox_Groupes_Dun_Employe_recherche->setVisible(false);
 
 
+    pushButton_MANUAL_pay_whole_salary->disable(this);
     pushButton_MANUAL_pay_for_selected_PAY_GROUP->disable(this);
 
 

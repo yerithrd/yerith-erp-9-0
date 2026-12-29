@@ -470,32 +470,32 @@ Program executing directory: &quot;%2&quot;.</translation>
         <translation>%1 - connection via IP address !</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5389"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5416"/>
         <source>No CSV data</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5390"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5417"/>
         <source>No CSV data to save out !</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5402"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5429"/>
         <source>Bad deployment</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5403"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5430"/>
         <source>Table bad deployment !</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5531"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5558"/>
         <source>MAUVAIS DÉPLOIEMENT</source>
         <translation>WRONG DEPLOYMENT</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5532"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5559"/>
         <source>MAUVAIS DÉPLOIEMENT du tableau!</source>
         <translation>USER TABLE HEADER WRONG DEPLOYMENT!</translation>
     </message>
@@ -735,28 +735,28 @@ Click Cancel to exit.</source>
         <translation>	[ pdf receipt size: &apos;%1&apos; ]</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5149"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5176"/>
         <source>dont total TVA: &amp; &amp; %1\\ 
 </source>
         <translation>with total ATC: &amp; &amp; %1\\ 
 </translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5151"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5178"/>
         <source>Montant re\c{c}u: &amp; &amp; %1\\ 
 </source>
         <translation>Received amount: &amp; &amp; %1\\ 
 </translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5154"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5181"/>
         <source>Montant remi: &amp; &amp; %1\ 
 </source>
         <translation>Due amount: &amp; &amp; %1\ 
 </translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.hpp" line="850"/>
+        <location filename="src/utils/yerith-erp-utils.hpp" line="852"/>
         <source>Informations sur l&apos;entreprise</source>
         <translation>Company info</translation>
     </message>
@@ -811,7 +811,7 @@ Press m &apos;Cancel&apos; to exit %2</translation>
         <location filename="src/admin/creer/yerith-erp-admin-create-window.cpp" line="607"/>
         <location filename="src/admin/modifier/yerith-erp-admin-modifier-window.cpp" line="1115"/>
         <location filename="src/admin/yerith-erp-admin-windows-commons.cpp" line="160"/>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="592"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="596"/>
         <location filename="src/windows/yerith-erp-ventes-window.cpp" line="408"/>
         <location filename="src/windows/yerith-erp-window-commons.cpp" line="1488"/>
         <source>Catégorie</source>
@@ -819,7 +819,7 @@ Press m &apos;Cancel&apos; to exit %2</translation>
     </message>
     <message>
         <location filename="src/admin/creer/creer-CHARGE_FINANCIERE.cpp" line="232"/>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="561"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="565"/>
         <location filename="src/windows/yerith-erp-entrer-window.cpp" line="4708"/>
         <location filename="src/windows/yerith-erp-ventes-window.cpp" line="398"/>
         <source>Référence</source>
@@ -827,7 +827,7 @@ Press m &apos;Cancel&apos; to exit %2</translation>
     </message>
     <message>
         <location filename="src/admin/creer/creer-CHARGE_FINANCIERE.cpp" line="227"/>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1065"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1069"/>
         <location filename="src/widgets/table-view/yerith-erp-table-view.cpp" line="641"/>
         <location filename="src/widgets/table-view/yerith-erp-table-view.cpp" line="924"/>
         <location filename="src/windows/yerith-erp-entrer-window.cpp" line="4703"/>
@@ -837,19 +837,19 @@ Press m &apos;Cancel&apos; to exit %2</translation>
     </message>
     <message>
         <location filename="src/admin/modifier/yerith-erp-admin-modifier-window.cpp" line="1107"/>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="777"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="781"/>
         <source>Localisation</source>
         <translation>Site</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="635"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="639"/>
         <location filename="src/windows/yerith-erp-ventes-window.cpp" line="422"/>
         <source>Prix unitaire</source>
         <oldsource>Prix unitaire (P.U.)</oldsource>
         <translation>Unit price</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="773"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="777"/>
         <source>Remise (%)</source>
         <oldsource>Remise (pourcentage)</oldsource>
         <translation>Discount (%)</translation>
@@ -860,989 +860,989 @@ Press m &apos;Cancel&apos; to exit %2</translation>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="869"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="873"/>
         <source>Nom complet</source>
         <translation>Full name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="611"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="615"/>
         <location filename="src/windows/yerith-erp-ventes-window.cpp" line="412"/>
         <source>Qté</source>
         <oldsource>Qté vendue</oldsource>
         <translation>Qty</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="743"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="747"/>
         <location filename="src/windows/yerith-erp-ventes-window.cpp" line="426"/>
         <source>TVA</source>
         <translation>Tax</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="619"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="623"/>
         <source>Qté sortie</source>
         <translation>Qty</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="839"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="843"/>
         <source>Prénom</source>
         <translation>First name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="842"/>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="872"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="846"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="876"/>
         <source>Nom</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="968"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="972"/>
         <source>Quartier</source>
         <translation>Location</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="965"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="969"/>
         <source>Ville</source>
         <translation>City</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="993"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="997"/>
         <source>Boîte postale</source>
         <translation>Postal code</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="979"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="983"/>
         <source>Pays</source>
         <translation>Country</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="997"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1001"/>
         <source>Siège social</source>
         <translation>Headquarters</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="903"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="907"/>
         <source>Titre</source>
         <translation>Title</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1089"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1093"/>
         <source>À PAYER (mensuel)</source>
         <translation>due amount (MONTHLY)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1155"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1159"/>
         <source>Notifications</source>
         <translation>Notifications</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1135"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1139"/>
         <source>Date de création</source>
         <translation>Creation date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="477"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="481"/>
         <source>Référeur client</source>
         <translation>client referrer</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="481"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="485"/>
         <source>ID Référeur client</source>
         <translation>client referrer ID</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="539"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="543"/>
         <source>Réf. reçu vente</source>
         <translation>Sale receipt ref.</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="543"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="547"/>
         <source>Réf. reçu transfert</source>
         <translation>Transfer receipt ref.</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="603"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="607"/>
         <source>Stock maximum</source>
         <oldsource>stock maximum</oldsource>
         <translation>Max. stock qty</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="607"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="611"/>
         <source>Stock d&apos;alerte</source>
         <oldsource>stock d&apos;alerte</oldsource>
         <translation>Alert stock qty</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="643"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="647"/>
         <source>Référence achat</source>
         <translation>Purchase receipt ref.</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="654"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="658"/>
         <source>Prix d&apos;achat</source>
         <translation>Purchase price</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="677"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="681"/>
         <source>Agence bancaire</source>
         <oldsource>Agence compte bancaire</oldsource>
         <translation>Bank branch</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1008"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1012"/>
         <source>Secteurs d&apos;activités</source>
         <oldsource>Secteurs d&apos;activites</oldsource>
         <translation>Business sectors</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1042"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1046"/>
         <source>Numéro contribuable</source>
         <translation>Tax payer identification nr</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1046"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1050"/>
         <source>Nom représentant</source>
         <oldsource>Réprésentant</oldsource>
         <translation>Representant name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1054"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1058"/>
         <source>Nom fournisseur</source>
         <oldsource>Fournisseur</oldsource>
         <translation>Supplier name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="473"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="477"/>
         <source>ID</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="444"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="448"/>
         <source>Rabais FIDÉLITÉ CLIENTS (%1)</source>
         <translation>Discount CLIENT LOYALTY (%1)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="448"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="452"/>
         <source>Service supplément (ajout commercial)</source>
         <translation>Service fee</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="451"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="455"/>
         <source>Remise (%1)</source>
         <translation>Discount (%1)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="455"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="459"/>
         <source>Département NON &quot;stocks/objets physiques&quot;</source>
         <oldsource>Département de stocks/objets physiques</oldsource>
         <translation>NON physical &quot;stocks/object department&quot;</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="458"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="462"/>
         <source>type de ligne budgétaire</source>
         <translation>budget line type</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="461"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="465"/>
         <source>jour de paie (mois)</source>
         <translation>day of salary payment (month)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="464"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="468"/>
         <source>Service</source>
         <translation>Service</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="467"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="471"/>
         <source>Vente en gros</source>
         <translation>Whole sale</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="470"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="474"/>
         <source>ID ALERTE</source>
         <translation>ALERT ID</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="485"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="489"/>
         <source>Groupes du client</source>
         <translation>Client group</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="489"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="493"/>
         <source>Groupes du client (ID)</source>
         <translation>Client group (ID)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="493"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="497"/>
         <source>Groupe de paie (hr)</source>
         <translation>PAY GROUP [hr]</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="497"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="501"/>
         <source>Groupes d&apos;1 employé</source>
         <translation>EMPLOYEE GROUP</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="501"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="505"/>
         <source>Groupes d&apos;un employé (ID)</source>
         <translation>EMPLOYEE GROUP (ID)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="505"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="509"/>
         <source>Historique ACTIF</source>
         <oldsource>Historique stock ACTIF</oldsource>
         <translation>history enabled</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="509"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="513"/>
         <source>Historique stock</source>
         <translation>Stock history</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="513"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="517"/>
         <source>Membres du groupe (leurs ID)</source>
         <translation>Group member ID</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="517"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="521"/>
         <source>TAXES IMPOSABLES (%)</source>
         <translation>TAXES (%)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="521"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="525"/>
         <source>Rabais (%)</source>
         <translation>Discount (%)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="525"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="529"/>
         <source>MAX membres</source>
         <translation>MAX members</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="528"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="532"/>
         <source>client prochain RDV</source>
         <translation>client next appointment</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="531"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="535"/>
         <source>ID client</source>
         <translation>client ID</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="535"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="539"/>
         <source>Réf. reçu paiement</source>
         <oldsource>Reçu paiement</oldsource>
         <translation>Payment receipt ref.</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="547"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="551"/>
         <source>Gestionnaire stock</source>
         <translation>Stock manager</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="551"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="555"/>
         <source>Nom d&apos;utilisateur du commandeur de l&apos;achat</source>
         <translation>Purchase ordering user&apos;s ID </translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="555"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="559"/>
         <source>Statut achat fournisseur</source>
         <translation>Supplier purchase status</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="558"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="562"/>
         <source>MÉMO POUR RECHERCHE</source>
         <translation>MEMO FOR SEARCH</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="565"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="569"/>
         <source>Compte fournisseur</source>
         <translation>Supplier account</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="569"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="573"/>
         <source>Compte FIDÉLITÉ CLIENT</source>
         <oldsource>Compte client (fidélité)</oldsource>
         <translation>CLIENT LOYALTY account</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="573"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="577"/>
         <source>Compte client (CASH avancé)</source>
         <translation>CLIENT (CASH ADVANCED)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="577"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="581"/>
         <source>Compte client</source>
         <translation>Client account</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="581"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="585"/>
         <source>Dette maximale</source>
         <translation>Maximal debt</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="585"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="589"/>
         <source>Numéro unique</source>
         <translation>UNIQUE IDENTIFIER</translation>
     </message>
     <message>
         <location filename="src/admin/creer/yerith-erp-admin-create-window.cpp" line="603"/>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="589"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="593"/>
         <source>Département</source>
         <oldsource>Département produit</oldsource>
         <translation>Department</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="595"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="599"/>
         <source>Quantité</source>
         <translation>Quantity</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="599"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="603"/>
         <source>Stock minimum</source>
         <translation>Minimum stock</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="615"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="619"/>
         <source>Qté totale</source>
         <oldsource>Qté total</oldsource>
         <translation>Total qty</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="623"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="627"/>
         <source>Description groupe</source>
         <translation>Group description</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="627"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="631"/>
         <source>Description fournisseur</source>
         <translation>Supplier business information</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="631"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="635"/>
         <source>Description produit</source>
         <translation>Item description</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="639"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="643"/>
         <source>Prix unitaire (en gros)</source>
         <translation>Unit price (whole sale)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="647"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="651"/>
         <source>Programme de fidélité clients</source>
         <translation>LOYALTY client program</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="651"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="655"/>
         <source>Prix d&apos;achat précédent</source>
         <translation>Previous buying price</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="658"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="662"/>
         <source>Prix vente précédent</source>
         <translation>Previous selling price</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="662"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="666"/>
         <source>P.V. (en gros) précédent</source>
         <translation>Previous whole selling price</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="665"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="669"/>
         <source>Prix vente (TTC)</source>
         <oldsource>Prix vente</oldsource>
         <translation>Selling price (ATC)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="669"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="673"/>
         <source>Prix vente TTC (en gros)</source>
         <oldsource>Prix vente (en gros)</oldsource>
         <translation>Selling price ATC (whole sale)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="673"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="677"/>
         <source>Réf. compte bancaire</source>
         <translation>Bank account ref.</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="681"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="685"/>
         <source>Intitulé compte bancaire</source>
         <translation>Bank account title</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="685"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="689"/>
         <source>INTITULÉ LIGNE_BUDGETAIRE</source>
         <translation>BUDGET LINE TITLE</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="689"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="693"/>
         <source>RESTE LIGNE BUDGÉTAIRE</source>
         <translation>REMAINING BUDGET LINE</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="693"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="697"/>
         <source>MONTANT LIGNE BUDGÉTAIRE</source>
         <translation>BUDGET LINE AMOUNT</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="697"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="701"/>
         <source>Intitulé ligne BUDGÉTAIRE</source>
         <translation>BUDGET LINE title</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="701"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="705"/>
         <source>Institut compte bancaire</source>
         <translation>Bank</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="705"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="709"/>
         <source>Description compte bancaire</source>
         <oldsource>Description</oldsource>
         <translation>Bank account description</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="709"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="713"/>
         <source>Description CHARGE FINANCIÈRE</source>
         <translation>FINANCIAL EXPENSE DESCRIPTION</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="713"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="717"/>
         <source>Description LIGNE BUDGÉTAIRE</source>
         <translation>BUDGET LINE DESCRIPTION</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="717"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="721"/>
         <source>Description dép. produit</source>
         <translation>Product dep. description</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="721"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="725"/>
         <source>Description catégorie</source>
         <translation>Category description</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="725"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="729"/>
         <source>EST 1 catégorie</source>
         <translation>IS a category</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="729"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="733"/>
         <source>Nom Catégorie</source>
         <translation>Category name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="733"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="737"/>
         <source>Ligne Budgétaire</source>
         <translation>budget line</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="736"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="740"/>
         <source>Montant TVA</source>
         <translation>Tax</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="740"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="744"/>
         <source>Montant TVA (en gros)</source>
         <translation>Tax (whole sale)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="747"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="751"/>
         <source>Bénéfice</source>
         <oldsource>Marge bénéficiaire</oldsource>
         <translation>Profit</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="751"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="755"/>
         <source>Bénéfice (gros)</source>
         <translation>Profit (whole sale)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="755"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="759"/>
         <source>Montant reçu</source>
         <translation>Received amount</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="759"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="763"/>
         <source>Montant à rembourser</source>
         <translation>Due amount</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="763"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="767"/>
         <source>Total vente</source>
         <translation>Total sale</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="766"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="770"/>
         <source>Service supplément (Ajout commercial)</source>
         <translation>Service fee</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="769"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="773"/>
         <source>Remise prix</source>
         <translation>Discount (FCFA)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="781"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="785"/>
         <source>Localisation stock</source>
         <translation>Stock location</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="785"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="789"/>
         <source>Qté par lot</source>
         <translation>Qty / wage</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="789"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="793"/>
         <source>Lots entrant</source>
         <translation>Incoming wages</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="793"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="797"/>
         <source>Image fournisseur</source>
         <translation>Supplier image</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="797"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="801"/>
         <source>Image client</source>
         <translation>Client image</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="801"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="805"/>
         <source>Logo de l&apos;entreprise</source>
         <translation>Company logo</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="805"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="809"/>
         <source>payement RH</source>
         <oldsource>is_payement_hr_HR</oldsource>
         <translation>HR Payment</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="809"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="813"/>
         <source>Image produit</source>
         <translation>Item image</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="813"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="817"/>
         <source>Jour de Paye</source>
         <translation>Payment date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="817"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="821"/>
         <source>Début d&apos;appartenance</source>
         <translation>START BELONGING DATE</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="821"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="825"/>
         <source>Fin d&apos;appartenance</source>
         <oldsource>Fin d&apos;appartenancen</oldsource>
         <translation>END BELONGING DATE</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="825"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="829"/>
         <source>Date péremption</source>
         <translation>Expiration date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="829"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="833"/>
         <source>Date réception</source>
         <translation>Reception date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="833"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="837"/>
         <source>Date commande</source>
         <translation>Order date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="836"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="840"/>
         <source>Date entrée</source>
         <translation>Entrance date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="846"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="850"/>
         <source>Nom récepteur</source>
         <translation>Receiver</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="850"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="854"/>
         <source>Nom magasinier</source>
         <translation>Storekeeper</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="854"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="858"/>
         <source>ID magasinier</source>
         <translation>Storekeeper ID</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="858"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="862"/>
         <source>ID caissier</source>
         <translation>Cashier ID</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="862"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="866"/>
         <source>Nom caissier</source>
         <translation>Cashier name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="866"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="870"/>
         <source>Créateur</source>
         <translation>Creator</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="876"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="880"/>
         <source>MESSAGE PDV REÇU PETIT</source>
         <translation>POS SMALL RECEIPT MESSAGE</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="879"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="883"/>
         <source>ID nom utilisateur</source>
         <translation>User&apos;s ID</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="882"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="886"/>
         <source>Stocks ID</source>
         <translation>Stock ID</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="884"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="888"/>
         <source>Manager</source>
         <translation>Manager</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="886"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="890"/>
         <source>Département empl.</source>
         <translation>Employee depart.</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="888"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="892"/>
         <source>Position/fonction</source>
         <translation>Position / function</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="890"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="894"/>
         <source>mesure</source>
         <translation>unit of measure</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="892"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="896"/>
         <source>TITRES</source>
         <translatorcomment>Titles</translatorcomment>
         <translation>titles</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="894"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="898"/>
         <source>Stock manager</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="897"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="901"/>
         <source>Mot de passe</source>
         <translation>Password</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="900"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="904"/>
         <source>Mesure (unité)</source>
         <translation>Measure (unit)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="906"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="910"/>
         <source>Titre appelation</source>
         <translation>Title</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="909"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="913"/>
         <source>rôle</source>
         <translation>role</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="912"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="916"/>
         <source>nom rôle</source>
         <translation>role name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="915"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="919"/>
         <source>Émail</source>
         <translation>E-mail</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="918"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="922"/>
         <source>Référence fourn.</source>
         <translation>Supplier ref.</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="922"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="926"/>
         <source>Référence fidélité clients</source>
         <translation>LOYALTY client program reference</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="926"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="930"/>
         <source>Référence groupe</source>
         <translation>Group reference</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="930"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="934"/>
         <source>Référence gr. de paie (HR)</source>
         <translation>PAY Group ref. (HR)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="934"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="938"/>
         <source>Référence gr. d&apos;employés (HR)</source>
         <translation>employee group ref. (HR)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="938"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="942"/>
         <source>Référence client</source>
         <translation>Client reference</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="942"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="946"/>
         <source>Numéro téléphone 1</source>
         <translation>Phone number (1)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="946"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="950"/>
         <source>Numéro téléphone 2</source>
         <translation>Phone number (2)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="950"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="954"/>
         <source>Lieu naissance</source>
         <translation>Place of birth</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="954"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="958"/>
         <source>Date naissance</source>
         <translation>Date of birth</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="958"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="962"/>
         <source>Quartier client</source>
         <translation>Client location</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="962"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="966"/>
         <source>Ville client</source>
         <translation>Client city</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="972"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="976"/>
         <source>Région/État client</source>
         <translation>Client region/state</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="976"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="980"/>
         <source>Province/État</source>
         <translation>Province/State</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="982"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="986"/>
         <source>Adresse</source>
         <translation>Address</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="985"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="989"/>
         <source>Adresse IP</source>
         <translation>IP address</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="989"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="993"/>
         <source>Adresse IP réseau imprimante ther.</source>
         <translation>IP ADDRESS NETWORK THERMAL PRINTER</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1000"/>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1127"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1004"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1131"/>
         <source>Notes</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1004"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1008"/>
         <location filename="src/widgets/table-view/yerith-erp-fournisseurs-table-view.cpp" line="58"/>
         <source>Nom Entreprise</source>
         <oldsource>Entreprise</oldsource>
         <translation>Company name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1012"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1016"/>
         <source>Régistre de commerce</source>
         <translation>Trade registry</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1016"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1020"/>
         <source>Nom de l&apos;entreprise (carte)</source>
         <translation>Company name (card)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1020"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1024"/>
         <source>Siège (carte)</source>
         <translation>Headquarters (card)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1025"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1029"/>
         <source>GESTION CLIENTÈLE (carte)</source>
         <translation>CLIENT RELATIONSHIP MANAGEMENT (card)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1030"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1034"/>
         <source>SERVICE DU PROGRAMME DE FIDÉLITÉ (carte)</source>
         <translation>CLIENT RELATIONSHIP MANAGEMENT (card)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1034"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1038"/>
         <source>Émail (carte)</source>
         <translation>Email (card)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1038"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1042"/>
         <source>Téléphone (carte)</source>
         <translation>Phone number (card)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1050"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1054"/>
         <source>Nom client</source>
         <oldsource>Client</oldsource>
         <translation>Client name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1058"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1062"/>
         <source>Description prog. de fidélité clients</source>
         <oldsource>Desc. prog. de fidélité clients</oldsource>
         <translation>Cient LOYALTY PROG. DESCRIPTION</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1062"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1066"/>
         <source>Description client</source>
         <translation>Client information</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1069"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1073"/>
         <source>Désignation remise</source>
         <translation>Discount designation</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1073"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1077"/>
         <source>Désignation alerte</source>
         <translation>Alert designation</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1077"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1081"/>
         <source>Condition alerte</source>
         <translation>Alert condition</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1081"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1085"/>
         <source>Nom encaisseur</source>
         <oldsource>Encaisseur</oldsource>
         <translation>Cash receiver name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1085"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1089"/>
         <source>Date paiement</source>
         <translation>Payment date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1093"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1097"/>
         <source>Montant payé</source>
         <translation>Paid amount</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1096"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1100"/>
         <source>Date vente</source>
         <translation>Sale date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1099"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1103"/>
         <source>Date début</source>
         <translation>Begin (date)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1102"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1106"/>
         <source>Date fin</source>
         <translation>End (date)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1105"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1109"/>
         <source>Date sortie</source>
         <translation>Date</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1109"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1113"/>
         <source>Heure paiement</source>
         <translation>Payment time</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1112"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1116"/>
         <source>Heure vente</source>
         <translation>Sale time</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1116"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1120"/>
         <source>Heure sortie</source>
         <translation>Time</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1120"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1124"/>
         <source>Destinataire</source>
         <translation>Receiver</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1124"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1128"/>
         <source>Nom complet destinataire</source>
         <translation>Receiver name</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1131"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1135"/>
         <source>Message d&apos;alerte</source>
         <translation>Alert message</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1139"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1143"/>
         <source>Type d&apos;opération comptable</source>
         <translation>Financial accounting operation type</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1143"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1147"/>
         <source>Type de paiement</source>
         <oldsource>Type paiement</oldsource>
         <translation>Payment type</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1147"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1151"/>
         <source>entrée OU sortie</source>
         <translation>ENTRANCE or GOING OUT</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1151"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1155"/>
         <source>Type de vente</source>
         <oldsource>Type vente</oldsource>
         <translation>Sale type</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1159"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1163"/>
         <source>Remise résolue</source>
         <translation>Discount resolved</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1163"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1167"/>
         <source>Alerte résolue</source>
         <translation>Resolved alert</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1167"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1171"/>
         <source>Local. sortie</source>
         <translation>Site (outgoing)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1171"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1175"/>
         <source>Local. entrée</source>
         <translation>Site (incoming)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1175"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1179"/>
         <source>ID local. sortie</source>
         <translation>Site reference (outgoing)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1179"/>
+        <location filename="src/utils/yerith-erp-database-table-column.cpp" line="1183"/>
         <source>ID local. entrée</source>
         <translation>Site reference (incoming)</translation>
     </message>
@@ -2031,7 +2031,7 @@ Contacter l&apos;administrateur de Yerith</oldsource>
         <location filename="src/windows/supplier/yerith-erp-fournisseurs-window.cpp" line="843"/>
         <location filename="src/windows/yerith-erp-charges-financieres-window.cpp" line="301"/>
         <location filename="src/windows/yerith-erp-paiements-window.cpp" line="385"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1938"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1957"/>
         <source>Veuillez saisir une valeur numérique pour la recherche !</source>
         <oldsource>Veuillez saisir une valeur numérique pour la recherche!</oldsource>
         <translation>Type in a numeric value for search !</translation>
@@ -2049,7 +2049,7 @@ Contacter l&apos;administrateur de Yerith</oldsource>
         <location filename="src/windows/supplier/yerith-erp-fournisseurs-window.cpp" line="845"/>
         <location filename="src/windows/yerith-erp-charges-financieres-window.cpp" line="303"/>
         <location filename="src/windows/yerith-erp-paiements-window.cpp" line="388"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1940"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1959"/>
         <source>filtrer</source>
         <translation>filter</translation>
     </message>
@@ -2077,7 +2077,7 @@ Contacter l&apos;administrateur de Yerith</oldsource>
         <location filename="src/windows/yerith-erp-recherche-conditionnelle-window.cpp" line="319"/>
         <location filename="src/windows/yerith-erp-recherche-conditionnelle-window.cpp" line="321"/>
         <location filename="src/windows/yerith-erp-recherche-conditionnelle-window.cpp" line="323"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="2216"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="2235"/>
         <source>valeur à rechercher</source>
         <translation>value to search for</translation>
     </message>
@@ -3583,70 +3583,75 @@ by exiting this program window ?</translation>
         <translation>Stock qty</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="431"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="430"/>
+        <source>SERVICE</source>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="435"/>
         <source>Total TTC</source>
         <translation>Total ATC</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="943"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="962"/>
         <source>Veuillez saisir la quantité d&apos;articles à retourner !</source>
         <translation>Type in the quantity of articles to return !</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="947"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="966"/>
         <source>saisir la quantité d&apos;articles à retourner</source>
         <translation>type in the quantity of articles to return</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="965"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="984"/>
         <source>La quantité d&apos;articles à retourner doit être supérieure zéro !</source>
         <oldsource>La quantité d&apos;articles à retourner doit être supérieur zéro !</oldsource>
         <translation>The quantity of articles to return must be superior to zero !</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="969"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1039"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="988"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1058"/>
         <source>quantité d&apos;articles à retourner</source>
         <translation>article quantity to return</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="989"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1008"/>
         <source>VEUILLEZ SAISIR 1 NOM DU CLIENT &apos;valide&apos; !</source>
         <translation>PLEASE, ENTER A valid CLIENT NAME !</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="992"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1011"/>
         <source>NOM DU CLIENT</source>
         <translation>CLIENT NAME</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1004"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1023"/>
         <source>veuillez saisir 1 numéro de téléphone du client !</source>
         <translation>please, enter a client phone number !</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1008"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1027"/>
         <source>numéro de téléphone du client</source>
         <translation>client phone number</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1034"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1053"/>
         <source>La quantité d&apos;articles à retourner doit être inférieure ou égale à la quantité d&apos;articles qui a été vendu !</source>
         <oldsource>La quantité d&apos;articles à retourner doit être inférieur ou égale à la quantité d&apos;articles qui a été vendu !</oldsource>
         <translation>The quantity of articles to return must be inferior or equal to the sold quantity !</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1058"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1077"/>
         <source>Poursuivre avec l&apos;annulation de la vente avec la désignation &apos;%1&apos;, et avec la référence &apos;reçu de vente %2&apos; ?</source>
         <translation>Continue with cancelation of sale with designation &apos;%1&apos;, and with &apos;sale receipt reference %2&apos; ?</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1066"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1085"/>
         <source>poursuivre l&apos;annulation de la vente</source>
         <translation>continue sale cancelation</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1448"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1467"/>
         <source>La vente (avec référence &apos;reçu de vente %1&apos;) a été annulée avec succès !
 
 (Montant remis (crédité) au compte du client &apos;%2&apos;: &apos;%3&apos; !)</source>
@@ -3655,7 +3660,7 @@ by exiting this program window ?</translation>
 (Total amount reimbursed (credited) to client: &apos;%2&apos; &apos;%3&apos; !)</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1458"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1477"/>
         <source>La vente (avec référence &apos;reçu de vente %1&apos;) a été annulée avec succès !
 
 (Montant à rembourser au client (comptant): &apos;%2&apos; !)</source>
@@ -3664,7 +3669,7 @@ by exiting this program window ?</translation>
 (Total amount to be reimbursed to client: &apos;%2&apos; !)</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1527"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1546"/>
         <source>RETOUR D&apos;ACHAT de L&apos;ARTICLE &apos;%1&apos; (quantité retournée: &apos;%2&apos;) AYANT EU POUR RÉFÉRENCE DE REÇU DE VENTE: &apos;%3&apos; !
 
 NOM DU CLIENT: &quot;%4&quot; 
@@ -3678,43 +3683,43 @@ client PHONE NUMBER: &quot;%5&quot;.</translation>
         <location filename="src/utils/yerith-erp-payment-processing-information.cpp" line="148"/>
         <location filename="src/utils/yerith-erp-payment-processing-information.cpp" line="321"/>
         <location filename="src/windows/crm/modifier/yerith-erp-modifier-compte-client-window.cpp" line="488"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1498"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1517"/>
         <source>inconnu(e)</source>
         <translation>unknown</translation>
     </message>
     <message>
         <location filename="src/windows/crm/modifier/yerith-erp-modifier-compte-client-window.cpp" line="550"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1609"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1628"/>
         <source>paiements - échec</source>
         <translation>payment - failure</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1611"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1630"/>
         <source>1 entrée dans le tableau des paiements n&apos;a pas pu être faites pour la vente annulée (du client %1), avec référence &apos;reçu de vente %2&apos; !</source>
         <translation>An entry couldn&apos;t be inserted into payment table for canceled sale (of client %1), with &apos;sale receipt reference %2&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1626"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1645"/>
         <source>Échec de l&apos;annulation de la vente (avec référence &apos;%1&apos;) !</source>
         <translation>Cancellation of sale (with reference &apos;%1&apos;) unsuccessful !</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="2213"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="2232"/>
         <source>terme à rechercher (référence, fournisseur)</source>
         <translation>keyword to search for (reference, supplier)</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="2219"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="2238"/>
         <source>nom du caissier (caissière)</source>
         <translation>cashier name</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3246"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3265"/>
         <source>Cette fonctionnalité n&apos;est pas disponible pour les &apos;services&apos; !</source>
         <translation>Sale cancelation isn&apos;t possible for &apos;services&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3250"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3269"/>
         <source>fonctionnalité pas disponible</source>
         <translation>no sale cancelation</translation>
     </message>
@@ -3736,9 +3741,9 @@ client PHONE NUMBER: &quot;%5&quot;.</translation>
         <translation>client</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1946"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3181"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3184"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1947"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3200"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3203"/>
         <source>remise (%1)</source>
         <translation>discount (%1)</translation>
     </message>
@@ -3853,13 +3858,13 @@ client PHONE NUMBER: &quot;%5&quot;.</translation>
         <translation>keyword to search for (memo)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5516"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5543"/>
         <location filename="src/windows/stocks/yerith-erp-mouvements_de_stocks-window.cpp" line="1082"/>
         <source>pas de données à exporter au format csv</source>
         <translation>there are no data to export in csv format</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.cpp" line="5517"/>
+        <location filename="src/utils/yerith-erp-utils.cpp" line="5544"/>
         <location filename="src/windows/stocks/yerith-erp-mouvements_de_stocks-window.cpp" line="1084"/>
         <source>Il n&apos;y a pas de données à exporter au format csv !</source>
         <oldsource>Il n&apos;y a pas de données à exporter au format csv!</oldsource>
@@ -3879,7 +3884,7 @@ client PHONE NUMBER: &quot;%5&quot;.</translation>
         <location filename="src/windows/stocks/yerith-erp-marchandises-window.cpp" line="1600"/>
         <location filename="src/windows/stocks/yerith-erp-modifier-window.cpp" line="572"/>
         <location filename="src/windows/stocks/yerith-erp-sortir-window.cpp" line="2923"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1465"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1484"/>
         <source>succès</source>
         <translation>success</translation>
     </message>
@@ -3943,8 +3948,8 @@ by exiting this program window ?</translation>
     <message>
         <location filename="src/windows/crm/creer/yerith-erp-creer-compte-client-window.cpp" line="663"/>
         <location filename="src/windows/crm/creer/yerith-erp-creer-groupe-de-clients-window.cpp" line="734"/>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="477"/>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="595"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="479"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="581"/>
         <location filename="src/windows/supplier/yerith-erp-creer-fournisseur-window.cpp" line="895"/>
         <location filename="src/windows/supplier/yerith-erp-creer-groupe-DEMPLOYES-hr-window.cpp" line="758"/>
         <source>&apos; a été créer avec succès !</source>
@@ -3961,7 +3966,7 @@ by exiting this program window ?</translation>
         <location filename="src/windows/stocks/yerith-erp-marchandises-window.cpp" line="1612"/>
         <location filename="src/windows/stocks/yerith-erp-modifier-window.cpp" line="509"/>
         <location filename="src/windows/stocks/yerith-erp-modifier-window.cpp" line="580"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1630"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="1649"/>
         <source>échec</source>
         <translation>failed</translation>
     </message>
@@ -4440,12 +4445,12 @@ THIS FINANCIAL EXPENSE !)!</translation>
     </message>
     <message>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_meilleurs_stats.cpp" line="181"/>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="1490"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="1485"/>
         <source>D\&apos;etails en %1:</source>
         <translation>Details in %1:</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="2223"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="2218"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="3879"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="4583"/>
         <source>rankings - pas de données !</source>
@@ -4456,9 +4461,8 @@ THIS FINANCIAL EXPENSE !)!</translation>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="96"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="142"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="774"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1568"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1781"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="2447"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="957"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1587"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="150"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="612"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="846"/>
@@ -4489,150 +4493,150 @@ THIS FINANCIAL EXPENSE !)!</translation>
         <translation>\underline{\textbf{SUM (INVENTORY VALUE OF ALL STOCKS): %1}}</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="130"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="129"/>
         <source>tableaux de bords</source>
         <translation>business analytics</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="538"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="534"/>
         <source>%1 - bilan comptable</source>
         <translation>%1 - financial accounting report</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="556"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="552"/>
         <source>%1 - bilan comptable pour produit - objet: (%2)</source>
         <translation>%1 - financial accounting report for a - PRODUCT - object: (%2)</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="580"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="576"/>
         <source>%1 - PALMARÈS des chiffres d&apos;affaires</source>
         <oldsource>%1 - comparaison des chiffres d&apos;affaires</oldsource>
         <translation>%1 - business turnover ranking</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="599"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="595"/>
         <source>%1 - évolution du chiffre d&apos;affaire</source>
         <translation>%1 - business turnover progress</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="939"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="934"/>
         <source>générer les</source>
         <translation>generate the</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="941"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="936"/>
         <source>générer le bilan comptable</source>
         <translation>generate financial accounting report</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="943"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="938"/>
         <source>générer le bilan comptable POUR 1 Produit - OBJET</source>
         <translation>generate financial accounting report For a Product - Object</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="945"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="940"/>
         <source>générer le chiffre d&apos;affaire</source>
         <translation>generate the business turnover</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="947"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="942"/>
         <source>ANALYSE COMPARÉ VENTES BÉNÉFICES</source>
         <translation>COMPARED ANALYSIS SALES PROFITS</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="949"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="944"/>
         <source>ANALYSE COMPARÉ ACHATS VENTES</source>
         <translation>COMPARED ANALYSIS PURCHASES SALES</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="951"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="946"/>
         <source>avec les quantités les plus vendues</source>
         <translation>with the highest sold quantities</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="952"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="947"/>
         <source>avec les quantités les moins vendues</source>
         <translation>with the least sold quantities</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="953"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="948"/>
         <source>avec les chiffres d&apos;affaires les plus élevés</source>
         <translation>with the highest business turnover</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="954"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="949"/>
         <source>avec les bénéfices les plus élevés</source>
         <translation>with the highest profit</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="955"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="950"/>
         <source>avec les bénéfices les moins élevés</source>
         <translation>with the least profit</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="956"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="951"/>
         <source>avec les chiffres d&apos;affaires zéro</source>
         <translation>with ZER0 as business turnover</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="957"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="952"/>
         <source>avec les chiffres d&apos;affaires les moins élevés</source>
         <translation>with the least business turnover</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="959"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="954"/>
         <source>articles</source>
         <translation>article item</translation>
     </message>
     <message>
         <location filename="src/admin/lister/yerith-erp-admin-lister-window.cpp" line="1673"/>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="960"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="955"/>
         <source>catégories</source>
         <translation>categories</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="961"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="956"/>
         <source>caissiers</source>
         <translation>cashiers</translation>
     </message>
     <message>
         <location filename="src/windows/supplier/yerith-erp-fournisseurs-window.cpp" line="564"/>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="963"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="958"/>
         <source>fournisseurs</source>
         <translation>suppliers</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="964"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="959"/>
         <source>villes</source>
         <translation>cities</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="965"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="960"/>
         <source>quartier</source>
         <translation>location</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="966"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="961"/>
         <source>régions, états</source>
         <translation>regions, states</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="967"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="962"/>
         <source>services</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="968"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="963"/>
         <source>diagramme linéaire</source>
         <translation>line plot</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="969"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="964"/>
         <source>diagramme à bandes</source>
         <translation>bar chart</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="970"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="965"/>
         <source>diagramme circulaire</source>
         <translation>pie chart</translation>
     </message>
@@ -4674,7 +4678,7 @@ THIS FINANCIAL EXPENSE !)!</translation>
     </message>
     <message>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_meilleurs_stats.cpp" line="226"/>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="1538"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="1533"/>
         <source>\item %1: \textbf{%2} (quantité vendue: %3)
 </source>
         <translation>\item %1: \textbf{%2} (sold quantity: %3)
@@ -4688,12 +4692,12 @@ THIS FINANCIAL EXPENSE !)!</translation>
 </translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="2488"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="2483"/>
         <source>Saisir le nom du fichier &apos;.csv&apos;</source>
         <translation>Enter CSV file name</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="2490"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="2485"/>
         <source>articles avec chiffre d&apos;affaire nul &quot;*.csv&quot; (*.csv)</source>
         <translation>articles with 0 business turnover &quot;*.csv* (*.csv)</translation>
     </message>
@@ -4712,14 +4716,14 @@ THIS FINANCIAL EXPENSE !)!</translation>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="238"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="253"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="268"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1797"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1809"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1821"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1844"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1858"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1883"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1898"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1913"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="973"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="985"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="997"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1010"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1023"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1037"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1050"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1065"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="172"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="185"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="197"/>
@@ -4765,7 +4769,7 @@ THIS FINANCIAL EXPENSE !)!</translation>
     </message>
     <message>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="287"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1964"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1104"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="295"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="992"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="5051"/>
@@ -4775,7 +4779,7 @@ THIS FINANCIAL EXPENSE !)!</translation>
     </message>
     <message>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="289"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1966"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1106"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="297"/>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_mensuelle.cpp" line="994"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="5053"/>
@@ -4784,66 +4788,20 @@ THIS FINANCIAL EXPENSE !)!</translation>
         <translation>Please enter a string in field &apos;name&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1615"/>
-        <source>Diagramme représentatif des pourcentages DES ACHATS ET DES VENTES par jour de semaine.</source>
-        <oldsource>Diagramme représentatif des pourcentages  DES ACHATS ET DES VENTES par jour de semaine.</oldsource>
-        <translation>Diagram illustrating PURCHASE sales percentages per days of week.</translation>
-    </message>
-    <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1505"/>
-        <source>\diagLegenditem{Ratio du chiffre d&apos;affaire jour--semaine.}{\onecol}</source>
-        <translation>\diagLegenditem{day - week business turnover ratio.}{\onecol}</translation>
-    </message>
-    <message>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="390"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="2071"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1211"/>
         <source>Details in %1:</source>
         <translation>Détails en %1:</translation>
     </message>
     <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="944"/>
-        <source>Pas d&apos;articles correspondants à la requête !</source>
-        <translation>NO PRODUCTS RESULTING FROM QUERY SEARCH !</translation>
-    </message>
-    <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="947"/>
-        <source>pas d&apos;articles !</source>
-        <translation>No products !</translation>
-    </message>
-    <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1165"/>
-        <source>Pas d&apos;achats et de ventes correspondants à la requête !</source>
-        <translation>NO PURCHASES AND SALES RETURNED FROM QUERY SEARCH !</translation>
-    </message>
-    <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1169"/>
-        <source>pas d&apos;achats et de ventes !</source>
-        <translation>NO PURCHASES AND SALES !</translation>
-    </message>
-    <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1508"/>
-        <source>\diagLegenditem{Ratio des achats jour--semaine.}{\onetopcol}</source>
-        <translation>\diagLegenditem{day - week purchase EXPENSE ratio.}{\onetopcol}</translation>
-    </message>
-    <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1510"/>
-        <source>Jours de semaines.</source>
-        <translation>days of week.</translation>
-    </message>
-    <message>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1513"/>
-        <source>Ratio du chiffre d&apos;affaire jour--semaine.</source>
-        <translation>Business turnover day weekly ratio.</translation>
-    </message>
-    <message>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="397"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="2078"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1218"/>
         <source>Détails en %1:</source>
         <translation>Details in %1:</translation>
     </message>
     <message>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="57"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1742"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="918"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="4847"/>
         <source>Le jour de &apos;début&apos; doit être antérieur au jour de la &apos;fin&apos; !</source>
         <translation>The &apos;begin&apos; date must be anterior to the &apos;end&apos; date !</translation>
@@ -4876,14 +4834,14 @@ Please check that begin and end dates are correct!</translation>
     </message>
     <message>
         <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="55"/>
-        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="1740"/>
+        <location filename="src/windows/include/YERITH_TABLEAUX_DE_BORDS_analyse_comparee_jour_semaine.cpp" line="916"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="4845"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="5457"/>
         <source>évolution du chiffre d&apos;affaire</source>
         <translation>business turnover progress</translation>
     </message>
     <message>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="2219"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="2214"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="3874"/>
         <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="4579"/>
         <source>Il n&apos;y a pas de données correspondante à la requête !
@@ -5018,35 +4976,35 @@ Please contact an administrator of %1</translation>
         <translation>reference</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.hpp" line="839"/>
-        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3178"/>
+        <location filename="src/utils/yerith-erp-utils.hpp" line="841"/>
+        <location filename="src/windows/yerith-erp-ventes-window.cpp" line="3197"/>
         <source>TVA (%1)</source>
         <translation>Tax (%1)</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.hpp" line="2037"/>
+        <location filename="src/utils/yerith-erp-utils.hpp" line="2039"/>
         <source>Il y&apos;a eu</source>
         <translation>There is</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.hpp" line="2038"/>
+        <location filename="src/utils/yerith-erp-utils.hpp" line="2040"/>
         <source> %1 résultat(s) à votre filtre !</source>
         <oldsource> %1 résultat à votre filtre !</oldsource>
         <translation> %1 result(s) to your filter !</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.hpp" line="2043"/>
+        <location filename="src/utils/yerith-erp-utils.hpp" line="2045"/>
         <source>Il ny&apos;a eu aucun résultat à votre filtre !</source>
         <oldsource>Il ny&apos;a eu aucun résultat à votre filtre!</oldsource>
         <translation>There is no associated data to your filter !</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.hpp" line="2100"/>
+        <location filename="src/utils/yerith-erp-utils.hpp" line="2102"/>
         <source>OUI</source>
         <translation>Yes</translation>
     </message>
     <message>
-        <location filename="src/utils/yerith-erp-utils.hpp" line="2100"/>
+        <location filename="src/utils/yerith-erp-utils.hpp" line="2102"/>
         <source>NON</source>
         <translation>No</translation>
     </message>
@@ -5345,9 +5303,9 @@ by exiting this program window ?</translation>
         <location filename="src/utils/print_latex_pdf/yerith-erp-print_yerith_latex_util_pdf.cpp" line="166"/>
         <location filename="src/utils/print_latex_pdf/yerith-erp-print_yerith_latex_util_pdf.cpp" line="356"/>
         <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1144"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1434"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1435"/>
         <location filename="src/windows/stocks/yerith-erp-sortir-window.cpp" line="1014"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="276"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="277"/>
         <location filename="src/windows/yerith-erp-qtable-widget-window-commons.cpp" line="164"/>
         <source>impression</source>
         <translation>print</translation>
@@ -5357,10 +5315,10 @@ by exiting this program window ?</translation>
         <location filename="src/utils/print_latex_pdf/yerith-erp-print_yerith_latex_util_pdf.cpp" line="167"/>
         <location filename="src/utils/print_latex_pdf/yerith-erp-print_yerith_latex_util_pdf.cpp" line="357"/>
         <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1146"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1436"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1437"/>
         <location filename="src/windows/stocks/yerith-erp-sortir-window.cpp" line="833"/>
         <location filename="src/windows/stocks/yerith-erp-sortir-window.cpp" line="1016"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="277"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="278"/>
         <location filename="src/windows/yerith-erp-qtable-widget-window-commons.cpp" line="165"/>
         <source>Il n&apos;y a pas de données à imprimer !</source>
         <oldsource>Il n&apos;y a pas de données a imprimer !</oldsource>
@@ -5372,10 +5330,10 @@ by exiting this program window ?</translation>
         <translation>storekeeper</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3350"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3962"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4852"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4889"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3351"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3963"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4853"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4890"/>
         <source>vendre</source>
         <translation>check out</translation>
     </message>
@@ -5423,101 +5381,101 @@ by exiting this program window ?</translation>
         <translation>Printing on network printer failed !</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1190"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1486"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1191"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1487"/>
         <location filename="src/windows/stocks/yerith-erp-sortir-window.cpp" line="857"/>
         <location filename="src/windows/stocks/yerith-erp-sortir-window.cpp" line="1044"/>
         <source>EXEMPLE (*NON VALIDE*)</source>
         <translation>SAMPLE (*NOT VALID*)</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1630"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1631"/>
         <source>annulation de la vente</source>
         <translation>cancel sale</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1632"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3978"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4870"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4908"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1633"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3979"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4871"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4909"/>
         <source>Vous avez annulé la vente !</source>
         <translation>You have canceled the sale!</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1689"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="1690"/>
         <source>localisation de vente à re-vérifier</source>
         <oldsource>localisation de vente a re-verifier</oldsource>
         <translation>Sale site to re-check</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2125"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2175"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2126"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2176"/>
         <source>montant d&apos;une remise</source>
         <translation>discounted amount</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2127"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2177"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2128"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2178"/>
         <source>Le montant d&apos;une remise sur un article doit être inférieur au prix unitaire de cet article !</source>
         <translation>The discounted amount of an article must be inferior to the unit price of that article !</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2367"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2781"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2368"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2782"/>
         <source>articles en stock</source>
         <translation>stock item</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2369"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2370"/>
         <source>Il n&apos;y a pas assez de articles en stock |</source>
         <translation>There are not enough items in stock |</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2783"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2784"/>
         <source>Il n&apos;y a pas assez de articles en stock !</source>
         <translation>There are not enough items in stock!</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2919"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2920"/>
         <source>Prix unitaire inférieur à zéro pour l&apos;article &apos;%1&apos; !</source>
         <translation>Unit price smaller than zero for article &apos;%1&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2925"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="2926"/>
         <source>prix unitaire d&apos;un article</source>
         <translation>article unit price</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3352"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3353"/>
         <source>Vous n&apos;avez pas choisi d&apos;articles à vendre !</source>
         <translation>You haven&apos;t selected any stock item to check out!</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4849"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4850"/>
         <source> articles (compte client FIDÉLITÉ) ?</source>
         <translation> items (CLIENT LOYALTY account) ?</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4886"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4887"/>
         <source> articles (compte client [AVANCE DE CASH]) ?</source>
         <translation> items (client account [CASH ADVANCED]) ?</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3879"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4798"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5370"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3880"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4799"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5371"/>
         <source>La quantité en stock de l&apos;article &apos;</source>
         <translation>The quantity of the stock item &apos;</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3889"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4807"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5377"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3890"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4808"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5378"/>
         <source> a été actualisée avec succès.</source>
         <translation> has been successfully updated.</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3893"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3894"/>
         <source> n&apos;a pas pu être actualisée!
 Contacter &apos;YERITH&apos;</source>
         <oldsource> n&apos;a pas pu être actualisée!
@@ -5525,60 +5483,60 @@ Contacter &apos;Yerith Labs&apos;</oldsource>
         <translation> couldn&apos;t be updated ! Contact YERITH</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3912"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3913"/>
         <source>&apos; articles a été éffectuée avec succès.</source>
         <translation>&apos; stock items could be done successfully.</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3939"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3940"/>
         <source>montant reçu du client</source>
         <translation>amount received from client</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3941"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3942"/>
         <source>Le montant reçu du client doit être supérieure à la somme total !</source>
         <translation>The received amount from the client must be greater than the total amount!</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3958"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3959"/>
         <source> articles (comptant) ?</source>
         <translation> articles (cash) ?</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4346"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4347"/>
         <source>PAYEMENT POUR PROGRAMME DE FIDÉLITÉ CLIENTS: &apos;%1&apos; (montant: %2)</source>
         <translation>PAYMENT FOR CLIENT LOYALTY PROGRAM &apos;%1&apos; (amount %2)</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4812"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5382"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4813"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5383"/>
         <source> n&apos;a pas pu être actualisée !
 Contacter &apos;YERITH&apos;</source>
         <translation> couldn&apos;t be updated !
 Please contact an administrator</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4830"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5399"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4831"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5400"/>
         <source>La vente de &apos;%1&apos; articles a été éffectuée avec succès !</source>
         <translation>Selling of &apos;%1&apos; stock items could be done successfully !</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3955"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4845"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4882"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3956"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4846"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4883"/>
         <source>Poursuivre avec la vente de </source>
         <translation>Continue the checkout of </translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3883"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4801"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5372"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3884"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4802"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5373"/>
         <source> (%1 pièce(s))</source>
         <translation> (%1 stock items)</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3909"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3910"/>
         <source>La vente de &apos;</source>
         <translation>The check out of &apos;</translation>
     </message>
@@ -5588,16 +5546,16 @@ Please contact an administrator</translation>
         <translation> stock items ?</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3916"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4835"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5404"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3917"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4836"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="5405"/>
         <source>succès d&apos;une vente</source>
         <translation>check out success</translation>
     </message>
     <message>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3977"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4868"/>
-        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4906"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="3978"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4869"/>
+        <location filename="src/windows/pos/yerith-erp-pointdevente-window.cpp" line="4907"/>
         <source>annulation d&apos;une vente</source>
         <translation>check out cancelation</translation>
     </message>
@@ -5664,7 +5622,7 @@ Please contact an administrator</translation>
         <location filename="src/admin/creer/creer-departements-de-produits.cpp" line="108"/>
         <location filename="src/admin/creer/creer-categorie.cpp" line="112"/>
         <location filename="src/admin/creer/creer-CHARGE_FINANCIERE.cpp" line="361"/>
-        <location filename="src/admin/creer/creer-LIGNE_BUDGETAIRE.cpp" line="133"/>
+        <location filename="src/admin/creer/creer-LIGNE_BUDGETAIRE.cpp" line="134"/>
         <location filename="src/admin/creer/creer-alerte.cpp" line="170"/>
         <location filename="src/admin/creer/creer-remise.cpp" line="213"/>
         <location filename="src/admin/creer/creer-compte-bancaire.cpp" line="107"/>
@@ -5690,8 +5648,8 @@ Please contact an administrator</translation>
         <location filename="src/admin/creer/creer-localisation.cpp" line="122"/>
         <location filename="src/windows/crm/creer/yerith-erp-creer-compte-client-window.cpp" line="649"/>
         <location filename="src/windows/crm/creer/yerith-erp-creer-groupe-de-clients-window.cpp" line="717"/>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="460"/>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="578"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="462"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="564"/>
         <location filename="src/windows/supplier/yerith-erp-creer-fournisseur-window.cpp" line="863"/>
         <location filename="src/windows/supplier/yerith-erp-creer-groupe-DEMPLOYES-hr-window.cpp" line="742"/>
         <source>&apos; n&apos;a pas pu être créer !</source>
@@ -6290,7 +6248,7 @@ In text field &apos;COMPANY (site)&apos; !</translation>
     </message>
     <message>
         <location filename="src/windows/crm/yerith-erp-clients-window.cpp" line="44"/>
-        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="962"/>
+        <location filename="src/windows/yerith-erp-tableaux-de-bord-window.cpp" line="957"/>
         <source>clients</source>
         <translation>clients</translation>
     </message>
@@ -7019,7 +6977,7 @@ by exiting this program window ?</translation>
         <translation>PAY GROUP [&quot;%1&quot;] DOESN&apos;T HAVE VALID BELONGING DATES for employee [%2] !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-calcul-salaire-EMPLOYE-window.cpp" line="391"/>
+        <location filename="src/windows/supplier/yerith-erp-calcul-salaire-EMPLOYE-window.cpp" line="392"/>
         <source>PAYEMENT DU SALAIRE pour l&apos;employé(e) &apos;%1&apos; 
 
 Groupe salariales: %2.</source>
@@ -7139,7 +7097,7 @@ PAY GROUPS: %2.</translation>
         <location filename="src/windows/crm/yerith-erp-groupes-dun-client-window.cpp" line="784"/>
         <location filename="src/windows/purchase/yerith-erp-achats-window.cpp" line="922"/>
         <location filename="src/windows/purchase/yerith-erp-achats-window.cpp" line="945"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1735"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1830"/>
         <location filename="src/windows/supplier/yerith-erp-fournisseurs-window.cpp" line="829"/>
         <location filename="src/windows/yerith-erp-charges-financieres-window.cpp" line="864"/>
         <location filename="src/windows/yerith-erp-charges-financieres-window.cpp" line="888"/>
@@ -7274,12 +7232,12 @@ by exiting this program window ?</translation>
         <location filename="src/windows/crm/yerith-erp-groupes-dun-client-window.cpp" line="491"/>
         <location filename="src/windows/crm/yerith-erp-groupes-dun-client-window.cpp" line="518"/>
         <location filename="src/windows/crm/yerith-erp-groupes-dun-client-window.cpp" line="547"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1375"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1392"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1418"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1461"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1485"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1515"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1470"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1487"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1513"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1556"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1580"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1610"/>
         <source>ajouter</source>
         <translation>add</translation>
     </message>
@@ -7459,8 +7417,8 @@ by exiting this program window ?</translation>
     </message>
     <message>
         <location filename="src/windows/crm/creer/yerith-erp-creer-groupe-de-clients-window.cpp" line="590"/>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="393"/>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="501"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="395"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="490"/>
         <location filename="src/windows/supplier/yerith-erp-creer-groupe-DEMPLOYES-hr-window.cpp" line="623"/>
         <location filename="src/windows/yerith-erp-entrer-window.cpp" line="4076"/>
         <location filename="src/windows/yerith-erp-entrer-window.cpp" line="4497"/>
@@ -7493,13 +7451,13 @@ Please, change the maximum member of this CLIENT LOYALTY group to &apos;%3&apos;
         <translation>create a client group</translation>
     </message>
     <message>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="234"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="236"/>
         <source>programme de fidélité clients</source>
         <translation>LOYALTY client program</translation>
     </message>
     <message>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="285"/>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="351"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="287"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="353"/>
         <source>VOUS étiez entrain de créer 1 Programme de fidélité client.
 Souhaiter vous annuler
 ceci en sortant de cette fenêtre du programme ?</source>
@@ -7508,25 +7466,25 @@ Would you like to cancel this now
 by exiting this program window ?</translation>
     </message>
     <message>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="291"/>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="357"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="293"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="359"/>
         <source>Vous avez annulé(e) 1 création d&apos;1 Programme de fidélité client !</source>
         <translation>You have canceled creation of a Client Account LOYALTY program !</translation>
     </message>
     <message>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="295"/>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="361"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="297"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="363"/>
         <source>ANNULER 1 création d&apos;1 Programme de fidélité client !</source>
         <translation>Cancel a Client Account LOYALTY program !</translation>
     </message>
     <message>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="408"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="410"/>
         <source>Le programme de fidélité de clients &apos;</source>
         <translation>client loyalty program &apos;</translation>
     </message>
     <message>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="463"/>
-        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="481"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="465"/>
+        <location filename="src/windows/crm/creer/yerith-erp-creer-un-programme-de-fidelite-clients-window.cpp" line="483"/>
         <source>créer 1 programme de fidélité clients</source>
         <translation>create a client loyalty program</translation>
     </message>
@@ -7807,7 +7765,7 @@ by exiting this program window ?</translation>
         <location filename="src/admin/creer/creer-CHARGE_FINANCIERE.cpp" line="360"/>
         <location filename="src/admin/creer/creer-LIGNE_BUDGETAIRE.cpp" line="107"/>
         <location filename="src/admin/creer/creer-LIGNE_BUDGETAIRE.cpp" line="117"/>
-        <location filename="src/admin/creer/creer-LIGNE_BUDGETAIRE.cpp" line="131"/>
+        <location filename="src/admin/creer/creer-LIGNE_BUDGETAIRE.cpp" line="132"/>
         <source>Yerith-pgi-9.0 ~ admin-créer-LIGNE BUDGÉTAIRE</source>
         <translation>Yerith-erp-9.0 ~ admin-create-budget line</translation>
     </message>
@@ -7887,7 +7845,7 @@ by exiting this program window ?</translation>
     </message>
     <message>
         <location filename="src/windows/supplier/yerith-erp-GROUPES-DE-PAIE-hr-window.cpp" line="820"/>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="431"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="420"/>
         <location filename="src/windows/yerith-erp-charges-financieres-window.cpp" line="736"/>
         <source>LIGNE BUDGETAIRE</source>
         <translation>BUDGET LINE</translation>
@@ -8046,13 +8004,13 @@ PLEASE, CHANGE MAX MEMBER COUNT TO &apos;%3&apos; or DECREASE ITS INITIAL MEMBER
         <translation>CREATE A pay group</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="297"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="291"/>
         <source>GROUPE DE PAIE hr</source>
         <translation>PAY GROUP hr</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="369"/>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="456"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="358"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="445"/>
         <source>VOUS étiez entrain de créer 1 groupe de PAIE.
 Souhaiter vous annuler
 ceci en sortant de cette fenêtre du programme ?</source>
@@ -8061,30 +8019,30 @@ Would you like to cancel this now
 by exiting this program window ?</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="376"/>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="463"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="365"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="452"/>
         <source>Vous avez annulé(e) 1 création d&apos;1 groupe de PAIE !</source>
         <translation>YOU canceled a creation of PAY GROUP !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="381"/>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="468"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="370"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="457"/>
         <source>ANNULER 1 création d&apos;1 groupe de PAIE !</source>
         <translation>CANCEL a PAY GROUP creation !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="432"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="421"/>
         <source>Créer 1 groupe DE PAYE nécessite déjà avoir créée LIGNE BUDGETAIRE à la section Administration !</source>
         <translation>Create a pay Group requires having create a Budget Line within Administration Section !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="516"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="505"/>
         <source>LE GROUPE DE PAIE &apos;</source>
         <translation>Pay group &apos;</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="581"/>
-        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="599"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="567"/>
+        <location filename="src/windows/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.cpp" line="585"/>
         <source>CRÉER 1 GROUPE DE PAIE (hr)</source>
         <translation>Create a pay group (HR)</translation>
     </message>
@@ -8094,22 +8052,57 @@ by exiting this program window ?</translation>
         <translation>AN EMPLOYEE GROUP</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="572"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="573"/>
         <source>Groupes d&apos;appartenance DE L&apos;EMPLOYÉ (%1) *** Groupe sélectionné : %2</source>
         <translation>Employee&apos;s groups (%1) *** Selected group : %2</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="916"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="926"/>
+        <source>Exécuter 1 paye manuelle pour l&apos;employé(e) : &quot;%1&quot; ?</source>
+        <translation>Pay (manually) employee : &quot;%1&quot; ?</translation>
+    </message>
+    <message>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="931"/>
+        <source>Payer (manuellement) 1 employé(e)</source>
+        <translation>Pay (manually) 1 employee</translation>
+    </message>
+    <message>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="961"/>
+        <source>PAYEMENT DU SALAIRE pour l&apos;employé(e) &apos;%1&apos; 
+
+Groupes salariaux: %2.</source>
+        <translation>SALARY PAYMENT for employee &apos;%1&apos; 
+
+PAY GROUPS: %2.</translation>
+    </message>
+    <message>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="979"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="987"/>
+        <source>PAIEMENT MANUEL du salaire</source>
+        <translation>MANUAL payment of salary</translation>
+    </message>
+    <message>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="980"/>
+        <source>PAIEMENT MANUEL du salaire Pour  L&apos;employé &apos;%1&apos; effectué avec SUCCÈS !</source>
+        <translation>MANUAL SALARY PAYMENT for employee &apos;%1&apos; done with SUCCESS !</translation>
+    </message>
+    <message>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="988"/>
+        <source>échec du PAIEMENT MANUEL affecté Pour L&apos;employé &apos;%1&apos; !</source>
+        <translation>failure of MANUAL SALARY PAYMENT for employee &apos;%1&apos; !</translation>
+    </message>
+    <message>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1003"/>
         <source>Exécuter 1 paye manuelle pour l&apos;employé(e) : (%1) du groupe d&apos;employés &quot;%2&quot; ?</source>
         <translation>Apply a manual pay to employee : (%1) of employee group &quot;%2&quot; ?</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="922"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1009"/>
         <source>Payer (manuellement) 1 employé(e) d&apos;1 groupe d&apos;employés</source>
         <translation>Pay (manually) 1 employee of an employee group</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="988"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1077"/>
         <source>PAYEMENT DU SALAIRE pour l&apos;employé(e) &apos;%1&apos; 
 
 Groupe salarial: %2.
@@ -8127,135 +8120,135 @@ PAY GROUP: %2.
 %3</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1012"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1020"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1101"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1109"/>
         <source>PAIEMENT MANUEL affecté Pour Le Groupe Sélectionné</source>
         <translation>MANUAL PAYMENT done for seclected pay group</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1013"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1102"/>
         <source>PAIEMENT MANUEL affecté Pour Le Groupe Sélectionné &apos;%1&apos; effectué avec SUCCÈS !</source>
         <translation>MANUAL PAYMENT done for seclected pay group &apos;%1&apos; Done with SUCCESS !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1021"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1110"/>
         <source>échec du PAIEMENT MANUEL affecté Pour Le Groupe Sélectionné &apos;%1&apos; !</source>
         <translation>failure of MANUAL PAYMENT for selected pay group &apos;%1&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1058"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1147"/>
         <source>date de fin AVANT date de début !</source>
         <translation>end date BEFORE begin date !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1059"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1148"/>
         <source>La date de fin [&quot;%1&quot;] d&apos;appartenance au groupe de paie (HR) &apos;%2&apos; DEVRAIT ÊTRE avant la date de début [&quot;%3&quot;] !</source>
         <translation>End date [&quot;%1&quot;], for belonging to PAY GROUP (HR) &apos;%2&apos;MUST BE SET BEFORE begin date [&quot;%3&quot;] !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1072"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1161"/>
         <source>date de fin NON POSTDATÉE par rapport à la date de début !</source>
         <translation>End DATE not after BEGIN-date !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1073"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1162"/>
         <source>La date de fin [&quot;%1&quot;] d&apos;appartenance au groupe de paie (HR) &apos;%2&apos; DEVRAIT ÊTRE daté de plus d&apos;1 jour de la date de début [&quot;%3&quot;] !</source>
         <translation>End date [&quot;%1&quot;] of belonging to PAY GROUP (HR) &apos;%2&apos; Shall be SET AFTER begin date [&quot;%3&quot;] !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1087"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1176"/>
         <source>date de début PRÉ-DATÉE !</source>
         <translation>begin date PREDATED !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1088"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1177"/>
         <source>La date de début [&quot;%1&quot;] d&apos;appartenance au groupe de paie (HR) &apos;%2&apos; DEVRAIT ÊTRE daté au minimum à partir de ce jour [&quot;%3&quot;] !</source>
         <translation>Begin date [&quot;%1&quot;], for belonging to PAY GROUP (HR) &apos;%2&apos; MUST BE SET AT LEAST starting this day [&quot;%3&quot;] !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1096"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1185"/>
         <source>NOUVELLES DATES D&apos;APPARTENACE</source>
         <translation>New belonging dates to PAY GROUP</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1097"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1186"/>
         <source>Pour faire de nouvelles dates d&apos;appartenance au groupe de paie (HR) &apos;%1&apos; pour cet employé [&quot;%2&quot;], VOUS DEVEZ LE RETIRER DE CE GROUPE, et ensuite l&apos;y remettre !</source>
         <translation>TO SET NEW BELONGING DATES FOR PAY GROUP [HR] &apos;%1&apos; for this employee [&quot;%2&quot;], YOU MUST REMOVE HIM from pay group, and then insert him anew !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1176"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1186"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1265"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1275"/>
         <source>ajouter périodes d&apos;appartenance</source>
         <translation>add belonging time frame</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1177"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1266"/>
         <source>LES DATES D&apos;APPARTENANCE AU GROUPE DE PAIE (HR) &apos;%1&apos; POUR L&apos;EMPLOYÉ [%2] ont été enregistrées avec succès !</source>
         <translation>dates of belonging to employee group (HR) &apos;%1&apos; FOR EMPLOYEE [%2] could be saved sucessfully !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1187"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1276"/>
         <source>LES DATES D&apos;APPARTENANCE AU GROUPE DE PAIE (HR) &apos;%1&apos; POUR L&apos;EMPLOYÉ [%2] N&apos;ONT PAS PU ÊTRE ENREGISTRÉES !</source>
         <translation>dates of belonging to employee group (HR) &apos;%1&apos; FOR EMPLOYEE [%2] couldn&apos;t be saved sucessfully !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1376"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1471"/>
         <source>LE GROUPE D&apos;EMPLOYÉS &apos;%1&apos; a déjà atteint son nombre maximum de membres (%2) !</source>
         <translation>EMPLOYEE GROUP &apos;%1&apos; has already reached its maximum members (%2) !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1393"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1488"/>
         <source>Cet employé appartient déjà à 1 groupe de paie (&quot;%1&quot;) incluant ses groupes d&apos;employés !</source>
         <translation>THIS employee already belongs to pay group (&quot;%1&quot;) via other employee groups he belongs to !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1420"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1515"/>
         <source>L&apos;EMPLOYÉ &apos;%1&apos; n&apos;a pas pu être ajouté dans le groupe des employés &apos;%2&apos; !</source>
         <translation>EMPLOYEE &apos;%1&apos; couldn&apos;t be added to EMPLOYEE GROUP &apos;%2&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1462"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1557"/>
         <source>L&apos;EMPLOYÉ &apos;%1&apos; EST DÉJÀ MEMBRE DU GROUPE D&apos;EMPLOYÉS &apos;%2&apos; !</source>
         <translation>Employee &apos;%1&apos; is already a member of employee group &apos;%2&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1486"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1581"/>
         <source>L&apos;employé &apos;%1&apos; n&apos;a pas pu être ajouté dans le GROUPE D&apos;EMPLOYÉS &apos;%2&apos; !</source>
         <translation>EMPLOYEE &apos;%1&apos; couldn&apos;t be added to EMPLOYEE GROUP &apos;%2&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1516"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1611"/>
         <source>L&apos;EMPLOYÉ &apos;%1&apos; a été ajouté dans le groupe des employés &apos;%2&apos; !</source>
         <translation>Employee &apos;%1&apos; has been successfully inserted to EMPLOYEE GROUP &apos;%2&apos; !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1560"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1655"/>
         <source>Retirer l&apos;employé : (%1) du groupe d&apos;employés &quot;%2&quot; ?</source>
         <translation>Remove employee : (%1) from Employee group &quot;%2&quot; ?</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1567"/>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1711"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1662"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1806"/>
         <source>Retirer l&apos;employé d&apos;1 groupe d&apos;employés</source>
         <translation>Remove an Employee from an Employee group</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1705"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1800"/>
         <source>L&apos;employé : (%1) a été retiré du groupe d&apos;employés &quot;%2&quot; !</source>
         <translation>Employee : (%1) has been removed from employee group &quot;%2&quot; !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1737"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1832"/>
         <source>Sélectionnez 1 Profile d&apos;Employé à afficher les détails.</source>
         <translation>Select an employee profile to view its details.</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1803"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="1898"/>
         <source>Groupes d&apos;appartenance DE L&apos;EMPLOYÉ (%1)</source>
         <translation>GROUPS of this employee (%1)</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="2126"/>
+        <location filename="src/windows/supplier/yerith-erp-GROUPES-dun-employe-hr-window.cpp" line="2224"/>
         <source>PORTRAIT DE L&apos;EMPLOYÉ(E) &quot;%1&quot;</source>
         <oldsource>PORTRAIT DE L&apos;EMPLOYÉ(E) %1</oldsource>
         <translation>EMPLOYEE &quot;%1&quot; PORTRAIT</translation>
@@ -8267,70 +8260,19 @@ PAY GROUP: %2.
         <translation>pay group details</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="142"/>
-        <source>Souhaitez Vous continuer avec la modification de la date de payement des salaires du groupe de paye : &quot;%1&quot; ?</source>
-        <translation>Do you want to pursue modification of SALARY payment date for PAY GROUP : &quot;%1&quot; ?</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="149"/>
-        <source>CONTINUER avec 1 modification de la date de PAYE</source>
-        <translation>Pursue with modification of SALARY PAY date</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="160"/>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="417"/>
+        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="191"/>
         <source>ANNULER avec 1 modification de la date de PAYE</source>
         <translation>Cancel modification of Salary PAY date</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="161"/>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="413"/>
+        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="187"/>
         <source>Vous avez annulé la modification de la date de PAYE !</source>
         <translation>YOU canceled modification of Salary PAY date !</translation>
     </message>
     <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="193"/>
-        <source>VOUS étiez entrain de modifier 1 groupe de paye.
-Souhaiter vous annuler
-ceci en sortant de cette fenêtre du programme ?</source>
-        <translation>YOU were modifying an PAY GROUP.
-Would you like to cancel this now
-by exiting this program window ?</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="199"/>
-        <source>Vous avez annulé(e) 1 modification d&apos;1 groupe de paye !</source>
-        <translation>YOU canceled a modification of PAY GROUP !</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="203"/>
-        <source>ANNULER 1 modification d&apos;1 groupe de paye !</source>
-        <translation>CANCEL a PAY GROUP modification !</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="236"/>
-        <source>Souhaitez Vous continuer avec L&apos;ENREGISTREMENT de la date de payement des salaires du groupe de paye : &quot;%1&quot; ?</source>
-        <translation>Do you want to pursue saving of SALARY payment date for PAY GROUP : &quot;%1&quot; ?</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="244"/>
-        <source>CONTINUER avec L&apos;ENREGISTREMENT de la date de PAYE</source>
-        <translation>Pursue with SAVING of SALARY PAY date</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="407"/>
+        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="181"/>
         <source>VOUS étiez entrain de modifier la date de payement. Souhaiter vous annuler ceci en sortant de cette fenêtre du programme ?</source>
         <translation>YOU were modifying payment date. DO you really want to exit this program window ?</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="263"/>
-        <source>ANNULER L&apos;ENREGISTREMENT de la date de PAYE</source>
-        <translation>Cancel SAVING of Salary PAY date</translation>
-    </message>
-    <message>
-        <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.cpp" line="264"/>
-        <source>Vous avez annulé L&apos;ENREGISTREMENT de la date de PAYE !</source>
-        <translation>YOU canceled saving of Salary PAY date !</translation>
     </message>
     <message>
         <location filename="src/windows/supplier/yerith-erp-DETAILS-DUN-GROUPE-DEMPLOYES-hr-window.cpp" line="29"/>
@@ -14648,8 +14590,8 @@ FOURNISSEURS</source>
     </message>
     <message>
         <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="1447"/>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10926"/>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10929"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9792"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9795"/>
         <source>Enregistrer</source>
         <translation>Save</translation>
     </message>
@@ -14698,111 +14640,96 @@ FOURNISSEURS</source>
         <translation>due amount (MONTHLY)</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="7717"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation></translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="7747"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="6613"/>
         <source>LIGNE BUDGÉTAIRE</source>
         <translation>Budget Line</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="6756"/>
-        <source>données de paye</source>
-        <translation>payment data</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="7221"/>
-        <source>Jour de paye</source>
-        <translation>payment date</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="8727"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="7593"/>
         <source>Annuler</source>
         <translation>Cancel</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9253"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="8119"/>
         <source>Aide</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9766"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="8632"/>
         <source>Actions</source>
         <translation>Functions</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10285"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9151"/>
         <source>Outils</source>
         <translation>Tools</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10772"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9638"/>
         <source>toolBar</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10792"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9658"/>
         <source>À propos</source>
         <translation>About Yerith-erp-9.0</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10808"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9674"/>
         <source>Changer d&apos;utilisateur</source>
         <translation>Sign in</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10820"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9686"/>
         <source>Fermeture</source>
         <translation>Close</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10832"/>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10835"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9698"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9701"/>
         <source>Menu principal</source>
         <translation>Main menu</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10851"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9717"/>
         <source>Message d&apos;aide</source>
         <translation>User tip</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10854"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9720"/>
         <source>Appeler l&apos;aide</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10870"/>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10873"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9736"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9739"/>
         <source>Déconnecter l&apos;utilisateur</source>
         <translation>Sign out</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10890"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9756"/>
         <source>Administration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10902"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9768"/>
         <source>Informations sur l&apos;entreprise</source>
         <translation>Company info</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10914"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9780"/>
         <source>Qui suis je ?</source>
         <translation>Who am I?</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10941"/>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10944"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9807"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9810"/>
         <source>Annuler la création du GROUPE DE PAIE</source>
         <translation>cancel SALARY group creation</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10956"/>
-        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="10959"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9822"/>
+        <location filename="ui/supplier/yerith-erp-creer-GROUPE-DE-PAIE-hr-window.ui" line="9825"/>
         <source>Lister les fournisseurs</source>
         <translation>View suppliers</translation>
     </message>
@@ -15186,152 +15113,93 @@ FOURNISSEURS</source>
         <translation>budget line</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="7574"/>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="8039"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;Le &amp;quot;jour de paye&amp;quot; prend en compte&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;SEULEMENT le jour et le mois.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;L&apos;année n&apos;est pas prise en compte !&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic;&quot;/&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;En effet, des répétitions de payement&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;se feront des même jours et mois; Et ceci&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;pour chaque année.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;&amp;quot;PAY date&amp;quot; takes only into account&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;day and month Only.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;YEAR is not taken into account !&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic;&quot;/&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;IN fact, repetitive payments&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;will be done same days/months; AND THIS&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:8pt; font-weight:600; font-style:italic; text-decoration: underline;&quot;&gt;for each comming year.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="7577"/>
-        <source>données de paye</source>
-        <translation>payment data</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="8045"/>
-        <source>Jour de paye</source>
-        <translation>payment date</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9009"/>
-        <source>Enregistrer</source>
-        <translation>Save</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9472"/>
-        <source>MODIFIER
-le jour
-De PAYE</source>
-        <translation>MODIFY
-PAY DATE</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9937"/>
-        <source>ANNULER
-l&apos;enregistrement
-du jour de PAYE</source>
-        <oldsource>ANNULER
-l&apos;enregistrement
- du jour de PAYE</oldsource>
-        <translation>CANCEL
-saving
-Pay DATE</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="10444"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="7908"/>
         <source>Aide</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="10930"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="8394"/>
         <source>Actions</source>
         <translation>Functions</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="11423"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="8884"/>
         <source>Outils</source>
         <translation>Tools</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="11932"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9393"/>
         <source>toolBar</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="11952"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9413"/>
         <source>À propos</source>
         <translation>About Yerith-erp-9.0</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="11968"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9429"/>
         <source>Changer d&apos;utilisateur</source>
         <translation>Sign in</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="11980"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9441"/>
         <source>Fermeture</source>
         <translation>Close</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="11992"/>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="11995"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9453"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9456"/>
         <source>Lister des FOURNISSEURS / employés</source>
         <translation>VIEW SUPPLIERS / EMPLOYEES</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12011"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9472"/>
         <source>Message d&apos;aide</source>
         <translation>User tip</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12014"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9475"/>
         <source>Appeler l&apos;aide</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12030"/>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12033"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9491"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9494"/>
         <source>Déconnecter l&apos;utilisateur</source>
         <translation>Sign out</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12050"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9511"/>
         <source>Administration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12062"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9523"/>
         <source>Informations sur l&apos;entreprise</source>
         <translation>Company info</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12074"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9535"/>
         <source>Qui suis je ?</source>
         <translation>Who am I?</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12086"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9547"/>
         <source>Lister des GROUPES DE PAIE</source>
         <translation>VIEW PAY GROUP</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12089"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9550"/>
         <source>Lister les programmes de fidélité clients</source>
         <translation>View client LOYALTY programs</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12101"/>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12104"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9562"/>
+        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="9565"/>
         <source>Lister des groupes D&apos;EMPLOYÉS</source>
         <oldsource>Lister les groupes de clients</oldsource>
         <translation>View employee groups</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12116"/>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12119"/>
-        <source>Modifier le jour DE PAYE</source>
-        <translation>MODIFY PAY DATE</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12129"/>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12132"/>
-        <source>Annuler l&apos;enregistrement du jour de PAYE</source>
-        <translation>CANCEL saving Pay DATE</translation>
-    </message>
-    <message>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12142"/>
-        <location filename="ui/supplier/yerith-erp-DETAILS-DUN-GROUPE-DE-PAIE-hr-window.ui" line="12145"/>
-        <source>Enregistrer le jour de paye</source>
-        <translation>SAVE pay date</translation>
     </message>
 </context>
 <context>
@@ -18183,220 +18051,229 @@ employee group</translation>
         <translation>employee&apos;s groups (employee name)</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="1912"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="1913"/>
         <source>Désignation</source>
         <translation>Designation</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="1920"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="1918"/>
         <source>GROUPE DE PAIE</source>
         <oldsource>Référence GROUPE DE PAIE</oldsource>
         <translation>PAY GROUP</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="1928"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="1923"/>
         <source>Membres (Maximum)</source>
         <translation>Max member count</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="2973"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="2965"/>
         <source># groupes</source>
         <translation># groups</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="3492"/>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="4951"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="3484"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="4943"/>
         <source>dd/MM/yyyy</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="3964"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="3956"/>
         <source>date de début</source>
         <translation>Begin (date)</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="4432"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="4424"/>
         <source>date de fin</source>
         <translation>End (date)</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="5420"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="5412"/>
         <source>valider</source>
         <translation>ok</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="5475"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="5467"/>
         <source>activer</source>
         <translation>ACTIVATE</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="7036"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="7028"/>
         <source>SALAIRE CUMULÉ des groupes de paye</source>
         <oldsource>SALAIRE CUMULÉ À DATE</oldsource>
         <translation>PAY GROUPS CUMULATED SALARY</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="8080"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="8072"/>
         <source>SALAIRE du groupe de paie (HR) sélectionné</source>
         <oldsource>SALAIRE du groupe sélectionné</oldsource>
         <translation>selected PAY GROUP SALARY</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="8599"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="8591"/>
         <source>Payer
 MANUELLEMENT</source>
         <translation>PAY
 MANUALLY</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="9062"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="9054"/>
         <source>Image de L&apos;Employé(e)</source>
         <translation>EMPLOYEE IMAGE</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="9555"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="9547"/>
         <source>POSITION / Fonction</source>
         <translation>POSITION / Function</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="10022"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="10069"/>
+        <source>Payer
+MANUELLEMENT
+ (1 groupe)</source>
+        <translation>Pay
+MANUALLY
+ (1 group)</translation>
+    </message>
+    <message>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="10535"/>
         <source>RETOUR</source>
         <translation>BACK</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="10539"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="11052"/>
         <source>GROUPES 
  D&apos;EMPLOYÉS</source>
         <translation>EMPLOYEE 
  GROUP</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="11057"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="11570"/>
         <source>MENU
 DES
 FOURNISSEURS</source>
         <translation>Supplier_HR MENU</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="12089"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="12602"/>
         <source>Paiements</source>
         <translation>Payments</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="12608"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="13121"/>
         <source>Aide</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="13119"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="13632"/>
         <source>Actions</source>
         <translation>Functions</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="13629"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14142"/>
         <source>Outils</source>
         <translation>Tools</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14159"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14672"/>
         <source>toolBar</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14184"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14697"/>
         <source>À propos</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14200"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14713"/>
         <source>Changer d&apos;utilisateur</source>
         <translation>Sign in</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14212"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14725"/>
         <source>Fermeture</source>
         <translation>Close</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14228"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14741"/>
         <source>Message d&apos;aide</source>
         <translation>User tip</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14231"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14744"/>
         <source>Appeler l&apos;aide</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14247"/>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14250"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14760"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14763"/>
         <source>Déconnecter l&apos;utilisateur</source>
         <translation>Sign out</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14267"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14780"/>
         <source>Administration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14279"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14792"/>
         <source>Informations sur l&apos;entreprise</source>
         <translation>Company info</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14291"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14804"/>
         <source>Qui suis je ?</source>
         <translation>Who am I?</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14303"/>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14306"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14816"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14819"/>
         <source>Lister des fournisseurs / EMPLOYÉS</source>
         <translation>VIEW SUPPLIERS / EMPLOYEES</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14316"/>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14319"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14829"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14832"/>
         <source>Afficher les détails de ce groupe d&apos;EMPLOYÉS</source>
         <translation>SHOW EMPLOYEE GROUP DETAILS</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14331"/>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14334"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14844"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14847"/>
         <source>Lister des groupes de paie</source>
         <translation>View pay group</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14349"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14862"/>
         <source>AUGMENTER LA POLICE DU TABLEAU</source>
         <translation>INCREASE FONT SIZE OF TABLE</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14364"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14877"/>
         <source>diminuer la police du tableau</source>
         <translation>decrease table font size</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14378"/>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14381"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14891"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14894"/>
         <source>Imprimer des groupes de l&apos;employé</source>
         <oldsource>Imprimer la fiche des clients</oldsource>
         <translation>PRINT EMPLOYEE GROUP</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14396"/>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14399"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14909"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14912"/>
         <source>Paramétrer les impressions PDF</source>
         <translation>Parameterize PDF printing</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14414"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14927"/>
         <source>Exporter au format csv</source>
         <translation>Export as csv file</translation>
     </message>
     <message>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14429"/>
-        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14432"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14942"/>
+        <location filename="ui/supplier/yerith-erp-GROUPES-dun-employe-hr-window.ui" line="14945"/>
         <source>IMPRIMER 1 LISTE de groupes d&apos;employés jusqu&apos;au sélectionné</source>
         <translation>PRINT Employee group list till selected group</translation>
     </message>
@@ -21980,29 +21857,17 @@ stock (service)
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="807"/>
-        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="810"/>
-        <source>Imprimer des stocks à sortir</source>
-        <translation>Print outgoing stock</translation>
-    </message>
-    <message>
-        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="825"/>
+        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="806"/>
         <source>Exporter au format csv</source>
         <translation>Export as csv file</translation>
     </message>
     <message>
-        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="840"/>
-        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="843"/>
-        <source>Paramétrer les impressions PDF</source>
-        <translation>Parameterize PDF printing</translation>
-    </message>
-    <message>
-        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="858"/>
+        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="821"/>
         <source>AUGMENTER LA POLICE DU TABLEAU</source>
         <translation>INCREASE FONT SIZE OF TABLE</translation>
     </message>
     <message>
-        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="873"/>
+        <location filename="ui/stocks/yerith-erp-sortir-liststocks-window.ui" line="836"/>
         <source>diminuer la police du tableau</source>
         <translation>decrease table font size</translation>
     </message>
@@ -23149,29 +23014,17 @@ IMMOBILISATIONS</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="794"/>
-        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="797"/>
-        <source>Imprimer des stocks en vente</source>
-        <translation>Print stocks in sales</translation>
-    </message>
-    <message>
-        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="812"/>
+        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="793"/>
         <source>Exporter au format csv</source>
         <translation>Export as csv file</translation>
     </message>
     <message>
-        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="827"/>
-        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="830"/>
-        <source>Paramétrer les impressions PDF</source>
-        <translation>Parameterize PDF printing</translation>
-    </message>
-    <message>
-        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="845"/>
+        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="808"/>
         <source>AUGMENTER LA POLICE DU TABLEAU</source>
         <translation>INCREASE FONT SIZE OF TABLE</translation>
     </message>
     <message>
-        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="855"/>
+        <location filename="ui/pos/yerith-erp-pointdevente-liststocks-window.ui" line="818"/>
         <source>diminuer la police du tableau</source>
         <translation>decrease table font size</translation>
     </message>

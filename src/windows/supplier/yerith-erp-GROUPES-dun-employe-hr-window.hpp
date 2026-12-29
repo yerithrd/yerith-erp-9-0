@@ -135,6 +135,13 @@ private slots:
     void handle_activer_DATES_DAPPARTENANCE(int state);
 
 
+    inline void handle_MANUAL_pay()
+    {
+        YerithUtils::run_FUNCTION_ROUNDED_WITH_DB_TRANSACTION_WITH_ROLLBACK
+                        (this,
+                         &YerithGROUPES_DUN_EMPLOYE_Window::EXECUTER_handle_MANUAL_pay);
+    }
+
     inline void handle_MANUAL_pay_for_selected_PAY_GROUP_button()
     {
         YerithUtils::run_FUNCTION_ROUNDED_WITH_DB_TRANSACTION_WITH_ROLLBACK
@@ -142,6 +149,8 @@ private slots:
                          &YerithGROUPES_DUN_EMPLOYE_Window::EXECUTER_handle_MANUAL_pay_for_selected_PAY_GROUP_button);
     }
 
+
+    bool EXECUTER_handle_MANUAL_pay();
 
     bool EXECUTER_handle_MANUAL_pay_for_selected_PAY_GROUP_button();
 
@@ -222,6 +231,8 @@ private:
     YerithSqlTableModel *_curEMPLOYEEgroups_TableModel;
 
     double  _somme_SALAIRE_CUMULE_A_DATE;
+
+    QString _groupes_salariaux;
 
     QString _curEMPLOYEE_groupe_de_paie_hr;
 
