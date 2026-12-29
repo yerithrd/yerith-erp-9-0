@@ -379,6 +379,7 @@ double YerithERPCalculSalaireEMPLOYE::
             .arg(DATE_TO_STRING(GET_CURRENT_DATE),
                  payment_processing_info_IN_Out._nom_entreprise);
 
+    payment_processing_info_IN_Out._reference.truncate(50);
 
     payment_processing_info_IN_Out._designation =
         payment_processing_info_IN_Out._reference;
