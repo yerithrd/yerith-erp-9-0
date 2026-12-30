@@ -194,7 +194,7 @@ protected slots:
 
     inline bool ON_CLICKED_Show_paid_in_paid_out_VALUES_amount(const QModelIndex &modelIndex)
     {
-        ON_CLICKED_Show_paid_in_paid_out_VALUES_amount(modelIndex.row());
+        return ON_CLICKED_Show_paid_in_paid_out_VALUES_amount(modelIndex.row());
     }
 
 
